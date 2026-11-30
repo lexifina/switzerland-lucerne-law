@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lucerne only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-29 06:18 UTC, Lucerne: systematic collection (srl.lu.ch): 381 addresses read; 0 added, 0 changed, 0 removed; no change; 40 not published, 0 of them with no reason.
+**Last check:** 2026-11-30 06:30 UTC, Lucerne: systematic collection (srl.lu.ch): 337 addresses read; 0 added, 1 changed, 0 removed; changes found; 41 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Lucerne: systematic collection (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | daily | 2026-11-29 06:18 UTC | no change | watched |
+| [Lucerne: systematic collection (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | daily | 2026-11-30 06:30 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 06:24](checks/2026-11.md#ch-lexwork-lucerne-20261130t062446z) | lexwork-lucerne | 337 | 0 | 1 | 0 | 41 (0) | changes found | — |
 | [2026-11-29 06:12](checks/2026-11.md#ch-lexwork-lucerne-20261129t061216z) | lexwork-lucerne | 381 | 0 | 0 | 0 | 40 (0) | no change | — |
 | [2026-11-28 06:19](checks/2026-11.md#ch-lexwork-lucerne-20261128t061939z) | lexwork-lucerne | 343 | 0 | 1 | 0 | 40 (0) | changes found | [2](https://github.com/lexifina/switzerland-lucerne-law/compare/e8bffed5715f...856067043167) |
 | [2026-11-27 06:28](checks/2026-11.md#ch-lexwork-lucerne-20261127t062833z) | lexwork-lucerne | 300 | 0 | 0 | 0 | 39 (0) | no change | — |
