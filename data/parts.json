@@ -653,6 +653,13 @@
     "736a"
    ],
    "sha256": "c526f282ca6ed2e388f151ad933ec2ccd2fdbe12c7f0b2149db3f2a19cc9f04e"
+  },
+  "95-watch-20261202-001.json": {
+   "acts": [
+    "204",
+    "314-kobv"
+   ],
+   "sha256": "25b1a13bd5e0d2e062d3fc5998f1846103fd2d288d364b953f22ee4dac78ad3a"
   }
  },
  "schema": 1

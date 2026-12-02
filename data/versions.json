@@ -6096,7 +6096,7 @@
      "text_as_of": null,
      "units": 10,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/204/versions/2293",
-     "sha256": "22bf7d9a27825d3a6a58c02db233c80d3ba6a6f3621b228c54f3263130da7cc2"
+     "sha256": "a959c7b4f7f3828c4e13263d94a31d05b8ac7aa2bd549e2789b0a75a05a8564b"
     },
     {
      "from": "2018-01-01",
@@ -6105,7 +6105,7 @@
      "text_as_of": null,
      "units": 10,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/204/versions/3190",
-     "sha256": "81d893dfef0fc1179994f0ab86a9b088d74acb15083347ce87e611296d9f4dbf"
+     "sha256": "8359183cd79048648f31915547fb50cb9d543acea5e43de49ede573886ef1f89"
     },
     {
      "from": "2020-01-01",
@@ -6114,16 +6114,25 @@
      "text_as_of": null,
      "units": 10,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/204/versions/3541",
-     "sha256": "d173c5b706d4184de7f864fedaec26219f7e638b9ae727f8d82626691e93fe00"
+     "sha256": "eb6eacda4393bc86f35b35925c30d2705c87b173c826fcdaef2aad93d197d20f"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-10-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/204/versions/4724",
+     "sha256": "7315d229b401903da1f478cefb77a93e8d1987ff3fbe0f30903ffa2736c81ac1"
+    },
+    {
+     "from": "2026-11-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 9,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/204",
-     "sha256": "897fb10c0291b2d285f725524930fb0836b06466a682774602ac3f1357cdda04"
+     "sha256": "4bb6c195de5f1f792a2943ba7a056efb9eebc77854dcbfb296ec4774382fdda7"
     }
    ]
   },
@@ -6813,7 +6822,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/314/versions/2749",
-     "sha256": "2fca3e46b596a8320fcf9acea0bf8bb755dac1edd95e749dc2fbe3b0d69c06ad"
+     "sha256": "1f72e82cd8efb98c53cbd4956abc0deb692033cea95bdf1b80abb669d02e888f"
     },
     {
      "from": "2018-04-01",
@@ -6822,7 +6831,7 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/314/versions/3252",
-     "sha256": "6219613f9b1162248e44d7823d5692f01cb86f6e04026c439dc1568ca2741e16"
+     "sha256": "5a22df292d6534b6a239ff0fd1237ab5aee9a1f0184bf4682cf6bc2312573318"
     },
     {
      "from": "2020-01-01",
@@ -6831,7 +6840,7 @@
      "text_as_of": null,
      "units": 14,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/314/versions/3452",
-     "sha256": "607ddc99f2d7a434eb22c1269eab2d1093cbb700dde07a8921265ce3204b5001"
+     "sha256": "e0ec79c7b94dcba0d79bb1e3ff6377dae4f823fd863785b28ffbe46a94509d8f"
     },
     {
      "from": "2020-09-01",
@@ -6840,7 +6849,7 @@
      "text_as_of": null,
      "units": 14,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/314/versions/3906",
-     "sha256": "67d4df5b92d943500ed5e8c6ff867c4899d2a4ef9012808a052d9b713660f79f"
+     "sha256": "1461766dd247431f996c17b7130a5b139fb5c2d8bc3b11556da99766ac392e70"
     },
     {
      "from": "2023-01-01",
@@ -6849,16 +6858,25 @@
      "text_as_of": null,
      "units": 14,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/314/versions/3991",
-     "sha256": "d5430013039b03d6a28ab8cab25083a986e19f6a613cf93a7855e6972faa43ce"
+     "sha256": "f97a99ee16859ab8ad5e99c79830aa8e2e032630c378801f45eac272ea42f73b"
     },
     {
      "from": "2025-04-01",
+     "to": "2026-10-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 14,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/314/versions/4415",
+     "sha256": "b27cbe1576e9ebc7dc2e87926fdfe37cc9bc27a6cfaa0d003c3a1ea4ddbbca76"
+    },
+    {
+     "from": "2026-11-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 14,
+     "units": 13,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/314",
-     "sha256": "03569aff2037bd05eb0a5f9123a67ac548ada98872334a76e7b9db94696c7e7c"
+     "sha256": "b2a7a1edae6659d7d9af354ab92dc9c2f4f6aba0763846141691308dc6667cc2"
     }
    ]
   },
