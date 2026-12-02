@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Lucerne: systematic collection (srl.lu.ch) · `switzerland/lucerne/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 06:33 UTC**.
-- Acts held here: 588; current at the source: 587; changed at the source since the version held here: 1; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-02 06:09 UTC**.
+- Acts held here: 588; current at the source: 586; changed at the source since the version held here: 2; no longer at the source: 0.
 - Compared with the source in this read: 84 of the 588 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 41 (held here, no longer at the source: 39, changed at the source since the version held here: 1, in force later: 1); with no reason: 0.
+- Not published: 42 (held here, no longer at the source: 39, in force later: 3); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
