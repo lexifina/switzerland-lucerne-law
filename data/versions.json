@@ -17621,12 +17621,21 @@
     },
     {
      "from": "2024-08-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 62,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/540b/versions/4426",
+     "sha256": "12cbb29950f106681a449152f91bb9f818e5140185604545efdf6c3a05add0ac"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 62,
+     "units": 61,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/540b",
-     "sha256": "2a6fa1732558efe975fd0089f68ab9f2c8f00a8515a6b2575c772ed65d536eee"
+     "sha256": "805466e82c5d53582356b1a26777d21b9ff341cb49aa68f57a45a206250781ec"
     }
    ]
   },

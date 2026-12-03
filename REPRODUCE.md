@@ -1,6 +1,6 @@
 # How this repository was made (Lucerne)
 
-This file is written by the build on 2026-12-02, the day the source data was retrieved.
+This file is written by the build on 2026-12-03, the day the source data was retrieved.
 
 ## Sources
 
@@ -546,7 +546,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `522` | Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz | 2 | 2021-09-01 to 2025-02-01 |
 | `539c-universitatsstatut` | Statut der Universität Luzern | 13 | 2014-11-30 to 2025-12-01 |
 | `539f` | Habilitationsordnung der Universität Luzern | 2 | 2009-01-01 to 2023-12-01 |
-| `540b` | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern | 3 | 2012-02-01 to 2024-08-01 |
+| `540b` | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern | 4 | 2012-02-01 to 2026-12-01 |
 | `541a` | Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern | 4 | 2013-08-01 to 2026-08-01 |
 | `541d` | Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern | 1 | 2009-01-01 to 2009-01-01 |
 | `541o` | Promotionsordnung der Theologischen Fakultät der Universität Luzern für ein Doktorat der Philosophie (Dr. phil.) in theologischen Studien | 1 | 2018-08-01 to 2018-08-01 |
@@ -603,21 +603,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `899` | Beschluss über die Formularpflicht im Mietrecht | 1 | 2021-11-01 to 2021-11-01 |
 | `913` | Dekret über bäuerliche Hilfsmassnahmen | 1 | 1957-12-20 to 1957-12-20 |
 
-The build made 1434 commits:
+The build made 1435 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 308 | baseline texts where the record starts |
-| 1126 | named laws, court decisions and treaties |
+| 1127 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 7 commits on the branch `zukunft`: laws not yet in force on 2026-12-02.
+- 7 commits on the branch `zukunft`: laws not yet in force on 2026-12-03.
 - 6 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 2147 laws in the record.
-- 2729 tags.
+- 2148 laws in the record.
+- 2731 tags.
 
 ## Dates
 
@@ -629,7 +629,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `2613b8340e2750a2ed8bb671f50763c35e8e8f47396cb1d0c1b4d92a964dfec9` (15601572 bytes).
+- Corpus: sha256 `3a0887c738627d27e14b5e5315a5acbe4ac2a19365c1b17274acd48171149d29` (15712090 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

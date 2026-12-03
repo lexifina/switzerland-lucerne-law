@@ -660,6 +660,12 @@
     "314-kobv"
    ],
    "sha256": "25b1a13bd5e0d2e062d3fc5998f1846103fd2d288d364b953f22ee4dac78ad3a"
+  },
+  "95-watch-20261203-001.json": {
+   "acts": [
+    "540b"
+   ],
+   "sha256": "76b1efc9d20b274526b65ba75ab7d61fd8d1441138f8925f1686d867482e8f73"
   }
  },
  "schema": 1
