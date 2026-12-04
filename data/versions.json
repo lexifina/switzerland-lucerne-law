@@ -10469,18 +10469,27 @@
   },
   {
    "slug": "545j-cas-artificial-intelligence-management-for-business-value",
-   "short": "CAS Artificial Intelligence Management for Business Value",
-   "title": "Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value an der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern»",
+   "short": "SRL 545j",
+   "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value der Universität Luzern»",
    "url": "https://srl.lu.ch/app/de/texts_of_law/545j",
    "versions": [
     {
      "from": "2023-02-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 16,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/545j/versions/4045",
+     "sha256": "88c2664459dd82c0ab21502a2b128c22275c0ca54feff9e35a2b6475bdee5b67"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 16,
+     "units": 15,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/545j",
-     "sha256": "09df7f183520dd47ce022c71009214bfd423a9c72775248109d0173f208fd18a"
+     "sha256": "40ae72c50f962e7985429b5cd97ba52274952fad203ffe4dc0899e2693ec8b5f"
     }
    ]
   },
@@ -10714,7 +10723,7 @@
   {
    "slug": "546h",
    "short": "SRL 546h",
-   "title": "Reglement über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital",
+   "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Patientenzentriertem Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital",
    "url": "https://srl.lu.ch/app/de/texts_of_law/546h",
    "versions": [
     {
@@ -10728,12 +10737,21 @@
     },
     {
      "from": "2025-02-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 19,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/546h/versions/4385",
+     "sha256": "85e7521626e0dfedffc813d282f953be4a78c16a5c2c0c20361a48e1b3ea29d3"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 19,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/546h",
-     "sha256": "21d51e30bd69e2260e55b1b5d66acc5e8d222fc9e7f12cf87b1b7ad76674826b"
+     "sha256": "28d56e2bcdac1d92a66675ed975d8fbf02bdcac28a5ba7f915c84633634377b3"
     }
    ]
   },
@@ -18154,12 +18172,21 @@
     },
     {
      "from": "2024-08-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 19,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/546g/versions/4223",
+     "sha256": "4413af4bad927657565688fbab17a09fc09d614d63bf283fd508826a0cabac8d"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 19,
+     "units": 18,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/546g",
-     "sha256": "0f1fc977ca87f558b4edc48067fc6f89a35e33798d3f8dba28fcd4f8a16143af"
+     "sha256": "9dcec4a6a8a2fe86c51d594f7310606e3e5313dea2407980916e0889297ed88b"
     }
    ]
   },
