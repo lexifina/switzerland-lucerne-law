@@ -1,6 +1,6 @@
 # How this repository was made (Lucerne)
 
-This file is written by the build on 2026-12-03, the day the source data was retrieved.
+This file is written by the build on 2026-12-04, the day the source data was retrieved.
 
 ## Sources
 
@@ -312,7 +312,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `545f` | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Growth and Transformation» des Instituts für Marketing and Analytics der Universität Luzern (IMA) | 2 | 2021-01-01 to 2025-02-01 |
 | `545g` | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Ecosystem Management» des Instituts für Marketing and Analytics der Universität Luzern (IMA) | 2 | 2021-04-01 to 2025-02-01 |
 | `545h` | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Innovation Implementation» des Instituts für Marketing and Analytics der Universität Luzern (IMA) | 2 | 2021-04-01 to 2025-02-01 |
-| `545j-cas-artificial-intelligence-management-for-business-value` | Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value an der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern» | 1 | 2023-02-01 to 2023-02-01 |
+| `545j-cas-artificial-intelligence-management-for-business-value` | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value der Universität Luzern» | 2 | 2023-02-01 to 2026-12-01 |
 | `545k-reglement-mas-moit` | Reglement zum Weiterbildungsangebot «MAS in Management of Innovative Technologies» des Instituts für Marketing und Analytics der Universität Luzern (IMA) in Kooperation mit der Hochschule Luzern (HSLU) | 2 | 2023-08-01 to 2025-02-01 |
 | `545l-reglement-mas-modi` | Reglement zum Weiterbildungsangebot «MAS in Management of Digital Innovation» des Instituts für Marketing und Analytics der Universität Luzern | 1 | 2023-08-01 to 2023-08-01 |
 | `545m` | Reglement über das Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Innovation Management» des Instituts für Marketing und Analytics der Universität Luzern (IMA) | 1 | 2025-02-01 to 2025-02-01 |
@@ -320,7 +320,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `546-fakultatsreglement-gmf` | Reglement der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern | 4 | 2019-08-01 to 2024-08-01 |
 | `546a` | Reglement über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals | 6 | 2019-01-01 to 2026-02-01 |
 | `546d` | Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich | 4 | 2020-02-01 to 2025-01-01 |
-| `546h` | Reglement über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital | 2 | 2023-08-01 to 2025-02-01 |
+| `546h` | Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Patientenzentriertem Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital | 3 | 2023-08-01 to 2026-12-01 |
 | `546i-organisationsreglement-chpe` | Organisationsreglement für das Zentrum für Gesundheit, Politik und Ökonomie bzw. Center for Health, Policy, and Economics (CHPE) | 1 | 2025-02-01 to 2025-02-01 |
 | `546j` | Organisationsreglement für das Zentrum für Rehabilitation in globalen Gesundheitssystemen | 1 | 2025-02-01 to 2025-02-01 |
 | `546k` | Organisationsreglement für das Zentrum für Hausarztmedizin und Community Care | 1 | 2025-02-01 to 2025-02-01 |
@@ -562,7 +562,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `546b` | Studien- und Prüfungsordnung für die Bachelor- und Masterstudiengänge in Gesundheitswissenschaften an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern | 3 | 2019-08-01 to 2024-02-01 |
 | `546c` | Studien- und Prüfungsordnung für den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich | 2 | 2020-02-01 to 2023-05-01 |
 | `546f` | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Gesundheitswissenschaften (Dr. sc.) | 2 | 2020-08-01 to 2023-05-01 |
-| `546g` | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.) | 3 | 2022-02-01 to 2024-08-01 |
+| `546g` | Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.) | 4 | 2022-02-01 to 2026-12-01 |
 | `547a` | Studien- und Prüfungsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern | 2 | 2023-09-01 to 2024-08-01 |
 | `547b` | Promotionsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern | 1 | 2024-05-01 to 2024-05-01 |
 | `671` | Beschluss über die Zuständigkeiten nach dem Gesetz über die Gewinnung von Bodenschätzen und die Nutzung des Untergrunds | 1 | 2014-01-01 to 2014-01-01 |
@@ -603,21 +603,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `899` | Beschluss über die Formularpflicht im Mietrecht | 1 | 2021-11-01 to 2021-11-01 |
 | `913` | Dekret über bäuerliche Hilfsmassnahmen | 1 | 1957-12-20 to 1957-12-20 |
 
-The build made 1435 commits:
+The build made 1438 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 308 | baseline texts where the record starts |
-| 1127 | named laws, court decisions and treaties |
+| 1130 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 7 commits on the branch `zukunft`: laws not yet in force on 2026-12-03.
+- 7 commits on the branch `zukunft`: laws not yet in force on 2026-12-04.
 - 6 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 2148 laws in the record.
-- 2731 tags.
+- 2151 laws in the record.
+- 2737 tags.
 
 ## Dates
 
@@ -629,7 +629,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `3a0887c738627d27e14b5e5315a5acbe4ac2a19365c1b17274acd48171149d29` (15712090 bytes).
+- Corpus: sha256 `5814243a5b70b4c19241bbb897d4874bcdfa56145ff15e7350eb566fff80ed13` (15810408 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
