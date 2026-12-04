@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:25:46Z",
+ "generated": "2026-12-04T06:30:03Z",
  "latest": {
   "lexwork-lucerne|switzerland/lucerne/acts": {
    "attempt": 1,
@@ -14,55 +14,61 @@
    },
    "census": {
     "checked": 84,
-    "current": 587,
+    "current": 585,
     "gone": 0,
     "held": 588,
     "not_at_source": 39,
     "out_of_scope": 3,
-    "pending": 1,
+    "pending": 3,
     "repo": 588,
     "source_in_scope": 588
    },
-   "check_id": "ch-lexwork-lucerne-20261203T055758Z",
+   "check_id": "ch-lexwork-lucerne-20261204T055911Z",
    "commits": {
-    "count": 2,
-    "from": "ce2a45510c8a492a77433473e0fbcb39965cff5a",
-    "to": "24f6fe375d73c91700453b7f6c11fb71927181b3"
+    "count": 4,
+    "from": "23245126cdf148106bcf05146d5a0a2ae1a36da3",
+    "to": "a17a3d96706d378f9e22e884bdc6ab9994145be3"
    },
    "corpus": "switzerland/lucerne/acts",
    "error": null,
-   "finished": "2026-12-03T06:00:12Z",
+   "finished": "2026-12-04T06:01:34Z",
    "flags": [],
-   "gap": 44,
+   "gap": 39,
    "note": "srl.lu.ch: index of 630 acts (630 in force); held 588; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 39 published only as PDF; 84 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [
-     "540b"
+     "545j",
+     "546g",
+     "546h"
     ],
     "removed": []
    },
-   "requests": 93,
+   "requests": 95,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
-     "540b"
+     "545j",
+     "546g",
+     "546h"
     ],
     "removed": []
    },
    "snapshot": "630 entries, 630 in force (srl.lu.ch)",
    "source": "lexwork-lucerne",
-   "started": "2026-12-03T05:57:58Z",
+   "started": "2026-12-04T05:59:11Z",
    "unexplained": 0,
    "update": {
     "append": {
-     "commits": 1,
+     "commits": 3,
      "corrections": null,
      "extended_acts": [
-      "540b"
+      "545j-cas-artificial-intelligence-management-for-business-value",
+      "546g",
+      "546h"
      ],
      "new_acts": []
     },
@@ -71,10 +77,11 @@
     "new": 0,
     "nothing_new": 0,
     "parts": [
-     "95-watch-20261203-001.json"
+     "95-watch-20261204-001.json",
+     "95-watch-20261204-002.json"
     ],
     "pdf_only": 0,
-    "re_read": 1,
+    "re_read": 3,
     "unreadable": 0
    },
    "verify": {
