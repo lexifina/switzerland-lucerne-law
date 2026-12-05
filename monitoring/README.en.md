@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lucerne only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 06:01 UTC, Lucerne: systematic collection (srl.lu.ch): 95 addresses read; 0 added, 3 changed, 0 removed; changes found; 39 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 05:58 UTC, Lucerne: systematic collection (srl.lu.ch): 94 addresses read; 0 added, 0 changed, 0 removed; no change; 40 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Lucerne: systematic collection (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | daily | 2026-12-04 06:01 UTC | changes found | watched |
+| [Lucerne: systematic collection (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | daily | 2026-12-05 05:58 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 05:56](checks/2026-12.md#ch-lexwork-lucerne-20261205t055644z) | lexwork-lucerne | 94 | 0 | 0 | 0 | 40 (0) | no change | — |
 | [2026-12-04 05:59](checks/2026-12.md#ch-lexwork-lucerne-20261204t055911z) | lexwork-lucerne | 95 | 0 | 3 | 0 | 39 (0) | changes found | [4](https://github.com/lexifina/switzerland-lucerne-law/compare/23245126cdf1...a17a3d96706d) |
 | [2026-12-03 05:57](checks/2026-12.md#ch-lexwork-lucerne-20261203t055758z) | lexwork-lucerne | 93 | 0 | 1 | 0 | 44 (0) | changes found | [2](https://github.com/lexifina/switzerland-lucerne-law/compare/ce2a45510c8a...24f6fe375d73) |
 | [2026-12-02 06:03](checks/2026-12.md#ch-lexwork-lucerne-20261202t060325z) | lexwork-lucerne | 300 | 0 | 2 | 0 | 42 (0) | changes found | [3](https://github.com/lexifina/switzerland-lucerne-law/compare/094649f97464...f4f89fee0409) |
