@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Lucerne: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-06 06:08 UTC, Lucerne: Systematische Sammlung (srl.lu.ch): 92 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 40 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-07 06:02 UTC, Lucerne: Systematische Sammlung (srl.lu.ch): 92 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 40 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Lucerne: Systematische Sammlung (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | täglich | 2026-12-06 06:08 UTC | keine Änderung | beobachtet |
+| [Lucerne: Systematische Sammlung (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | täglich | 2026-12-07 06:02 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 06:00](checks/2026-12.md#ch-lexwork-lucerne-20261207t060047z) | lexwork-lucerne | 92 | 0 | 0 | 0 | 40 (0) | keine Änderung | — |
 | [2026-12-06 06:06](checks/2026-12.md#ch-lexwork-lucerne-20261206t060638z) | lexwork-lucerne | 92 | 0 | 0 | 0 | 40 (0) | keine Änderung | — |
 | [2026-12-05 05:56](checks/2026-12.md#ch-lexwork-lucerne-20261205t055644z) | lexwork-lucerne | 94 | 0 | 0 | 0 | 40 (0) | keine Änderung | — |
 | [2026-12-04 05:59](checks/2026-12.md#ch-lexwork-lucerne-20261204t055911z) | lexwork-lucerne | 95 | 0 | 3 | 0 | 39 (0) | Änderungen gefunden | [4](https://github.com/lexifina/switzerland-lucerne-law/compare/23245126cdf1...a17a3d96706d) |
