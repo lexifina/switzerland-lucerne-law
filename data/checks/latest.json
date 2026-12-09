@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:32:40Z",
+ "generated": "2026-12-09T16:23:40Z",
  "latest": {
   "lexwork-lucerne|switzerland/lucerne/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 588,
     "source_in_scope": 588
    },
-   "check_id": "ch-lexwork-lucerne-20261208T060248Z",
+   "check_id": "ch-lexwork-lucerne-20261209T155752Z",
    "commits": null,
    "corpus": "switzerland/lucerne/acts",
    "error": null,
-   "finished": "2026-12-08T06:04:38Z",
+   "finished": "2026-12-09T15:59:41Z",
    "flags": [],
-   "gap": 40,
+   "gap": 42,
    "note": "srl.lu.ch: index of 630 acts (630 in force); held 588; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 39 published only as PDF; 84 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "630 entries, 630 in force (srl.lu.ch)",
    "source": "lexwork-lucerne",
-   "started": "2026-12-08T06:02:48Z",
+   "started": "2026-12-09T15:57:52Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 84,
-    "versions_checked": 203,
+    "versions_checked": 255,
     "versions_differ": 0
    }
   }
