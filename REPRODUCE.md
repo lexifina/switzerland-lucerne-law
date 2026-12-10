@@ -649,11 +649,11 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- A model (Claude) wrote the fetch and parse code and chose which acts to include; it wrote no law text. Every word of law comes from the canton's own collection.
+- A model wrote the fetch and parse code and chose which acts to include; it wrote no law text. Every word of law comes from the canton's own collection.
