@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Lucerne: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:27 UTC, Lucerne: Systematische Sammlung (srl.lu.ch): 92 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 44 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-11 15:06 UTC, Lucerne: Systematische Sammlung (srl.lu.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Lucerne: Systematische Sammlung (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | täglich | 2026-12-10 00:27 UTC | keine Änderung | beobachtet |
+| [Lucerne: Systematische Sammlung (srl.lu.ch)](https://srl.lu.ch/) | `<act>/` | täglich | 2026-12-10 00:27 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-lucerne-20261211t150639z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-lucerne-20261211t140653z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-lucerne-20261211t130658z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:07](checks/2026-12.md#ch-lexwork-lucerne-20261211t120722z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-lucerne-20261211t112143z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-lucerne-20261211t100646z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-lucerne-20261211t090646z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-lucerne-20261211t052917z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:26](checks/2026-12.md#ch-lexwork-lucerne-20261210t002610z) | lexwork-lucerne | 92 | 0 | 0 | 0 | 44 (0) | keine Änderung | — |
 | [2026-12-09 15:57](checks/2026-12.md#ch-lexwork-lucerne-20261209t155752z) | lexwork-lucerne | 92 | 0 | 0 | 0 | 42 (0) | keine Änderung | — |
 | [2026-12-08 06:02](checks/2026-12.md#ch-lexwork-lucerne-20261208t060248z) | lexwork-lucerne | 92 | 0 | 0 | 0 | 40 (0) | keine Änderung | — |

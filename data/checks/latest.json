@@ -1,43 +1,25 @@
 {
- "generated": "2026-12-10T00:54:49Z",
+ "generated": "2026-12-11T15:08:58Z",
  "latest": {
   "lexwork-lucerne|switzerland/lucerne/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 84,
-    "current": 588,
-    "gone": 0,
-    "held": 588,
-    "not_at_source": 39,
-    "out_of_scope": 3,
-    "pending": 0,
-    "repo": 588,
-    "source_in_scope": 588
-   },
-   "check_id": "ch-lexwork-lucerne-20261210T002610Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-lucerne-20261211T150639Z",
    "commits": null,
    "corpus": "switzerland/lucerne/acts",
-   "error": null,
-   "finished": "2026-12-10T00:27:57Z",
+   "error": "RuntimeError: switzerland-lucerne-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:40Z",
    "flags": [],
-   "gap": 44,
-   "note": "srl.lu.ch: index of 630 acts (630 in force); held 588; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 39 published only as PDF; 84 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 92,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -45,32 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "630 entries, 630 in force (srl.lu.ch)",
+   "snapshot": null,
    "source": "lexwork-lucerne",
-   "started": "2026-12-10T00:26:10Z",
+   "started": "2026-12-11T15:06:39Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [],
-    "held": 588,
-    "method": "each act compared this check (84 of 588: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from srl.lu.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": true,
-    "swept": 84,
-    "versions_checked": 236,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
