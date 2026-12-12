@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:08:58Z",
+ "generated": "2026-12-12T15:08:51Z",
  "latest": {
   "lexwork-lucerne|switzerland/lucerne/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-lucerne-20261211T150639Z",
+   "check_id": "ch-lexwork-lucerne-20261212T150635Z",
    "commits": null,
    "corpus": "switzerland/lucerne/acts",
    "error": "RuntimeError: switzerland-lucerne-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:06:40Z",
+   "finished": "2026-12-12T15:06:37Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-lucerne",
-   "started": "2026-12-11T15:06:39Z",
+   "started": "2026-12-12T15:06:35Z",
    "unexplained": 0,
    "verify": null
   }
