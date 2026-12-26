@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lucerne only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:07 UTC, Lucerne: systematic collection (srl.lu.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:24 UTC, Lucerne: systematic collection (srl.lu.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-lucerne-20261226t212455z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-lucerne-20261223t080935z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-lucerne-20261223t052012z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-lucerne-20261222t150714z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-lucerne-20261222t140953z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-lucerne-20261222t130930z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,10 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:12](checks/2026-11.md#ch-lexwork-lucerne-20261129t061216z) | lexwork-lucerne | 381 | 0 | 0 | 0 | 40 (0) | no change | — |
 | [2026-11-28 06:19](checks/2026-11.md#ch-lexwork-lucerne-20261128t061939z) | lexwork-lucerne | 343 | 0 | 1 | 0 | 40 (0) | changes found | [2](https://github.com/lexifina/switzerland-lucerne-law/compare/e8bffed5715f...856067043167) |
 | [2026-11-27 06:28](checks/2026-11.md#ch-lexwork-lucerne-20261127t062833z) | lexwork-lucerne | 300 | 0 | 0 | 0 | 39 (0) | no change | — |
-| [2026-11-26 06:31](checks/2026-11.md#ch-lexwork-lucerne-20261126t063135z) | lexwork-lucerne | 98 | 0 | 0 | 0 | 44 (0) | no change | — |
-| [2026-11-25 07:03](checks/2026-11.md#ch-lexwork-lucerne-20261125t070306z) | lexwork-lucerne | 447 | 127 | 0 | 0 | 44 (0) | changes found | [297](https://github.com/lexifina/switzerland-lucerne-law/compare/2438dbf24230...922d7128acdc) |
-| [2026-11-24 14:49](checks/2026-11.md#ch-lexwork-lucerne-20261124t144910z) | lexwork-lucerne | 500 | 161 | 3 | 0 | 164 (0) | the check failed | — |
-| [2026-11-24 12:09](checks/2026-11.md#ch-lexwork-lucerne-20261124t120903z) | lexwork-lucerne | 253 | 161 | 2 | 0 | 165 (0) | the check failed | — |
 
 ## Check it yourself
 
