@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "1-kv",
-   "path": "1-kv",
+   "path": "srl/1/1-kv",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Luzern",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "2-kbug",
-   "path": "2-kbug",
+   "path": "srl/2/2-kbug",
    "id": null,
    "eli": null,
    "title": "Kantonales Bürgerrechtsgesetz",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "5-ng",
-   "path": "5-ng",
+   "path": "srl/5/5-ng",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Niederlassung und den Aufenthalt",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "7",
-   "path": "7",
+   "path": "srl/7/7",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "10-strg",
-   "path": "10-strg",
+   "path": "srl/1/10-strg",
    "id": null,
    "eli": null,
    "title": "Stimmrechtsgesetz",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "20-organisationsgesetz-og",
-   "path": "20-organisationsgesetz-og",
+   "path": "srl/2/20-organisationsgesetz-og",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation von Regierung und Verwaltung",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "21",
-   "path": "21",
+   "path": "srl/2/21",
    "id": null,
    "eli": null,
    "title": "Gesetz über Konflikte zwischen den administrativen und richterlichen Behörden",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "23-hg",
-   "path": "23-hg",
+   "path": "srl/2/23-hg",
    "id": null,
    "eli": null,
    "title": "Haftungsgesetz",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "24",
-   "path": "24",
+   "path": "srl/2/24",
    "id": "G K 1994 2587 | G 1994 401",
    "eli": null,
    "title": "Gesetz über die Förderung der Gleichstellung von Frau und Mann",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "25-registergesetz",
-   "path": "25-registergesetz",
+   "path": "srl/2/25-registergesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Harmonisierung amtlicher Register",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "25b-owg",
-   "path": "25b-owg",
+   "path": "srl/2/25b-owg",
    "id": "G G 2026-002",
    "eli": null,
    "title": "Gesetz über die Datendrehscheibe und das Informationssystem Objektwesen",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "26",
-   "path": "26",
+   "path": "srl/2/26",
    "id": null,
    "eli": null,
    "title": "Informatikgesetz",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "27-publikationsgesetz",
-   "path": "27-publikationsgesetz",
+   "path": "srl/2/27-publikationsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die amtlichen Veröffentlichungen",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "28a",
-   "path": "28a",
+   "path": "srl/2/28a",
    "id": null,
    "eli": null,
    "title": "Statistikgesetz",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "29-geoinformationsgesetz-gig",
-   "path": "29-geoinformationsgesetz-gig",
+   "path": "srl/2/29-geoinformationsgesetz-gig",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Geoinformation und die amtliche Vermessung",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "30-kantonsratsgesetz-krg",
-   "path": "30-kantonsratsgesetz-krg",
+   "path": "srl/3/30-kantonsratsgesetz-krg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation und Geschäftsführung des Kantonsrates",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "38-kantonales-datenschutzgesetz-kdsg",
-   "path": "38-kantonales-datenschutzgesetz-kdsg",
+   "path": "srl/3/38-kantonales-datenschutzgesetz-kdsg",
    "id": null,
    "eli": null,
    "title": "Kantonales Gesetz über den Schutz von Personendaten",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "39",
-   "path": "39",
+   "path": "srl/3/39",
    "id": "G K 2011 1745, 1804 | G 2011 229",
    "eli": null,
    "title": "Gesetz über die Videoüberwachung",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "40-vrg",
-   "path": "40-vrg",
+   "path": "srl/4/40-vrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verwaltungsrechtspflege",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "50-behordengesetz-behg",
-   "path": "50-behordengesetz-behg",
+   "path": "srl/5/50-behordengesetz-behg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "51-personalgesetz-pg",
-   "path": "51-personalgesetz-pg",
+   "path": "srl/5/51-personalgesetz-pg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "150-gg",
-   "path": "150-gg",
+   "path": "srl/1/150-gg",
    "id": null,
    "eli": null,
    "title": "Gemeindegesetz",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "160-fhgg",
-   "path": "160-fhgg",
+   "path": "srl/1/160-fhgg",
    "id": "G G 2016 173",
    "eli": null,
    "title": "Gesetz über den Finanzhaushalt der Gemeinden",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "170",
-   "path": "170",
+   "path": "srl/1/170",
    "id": "G K 2013 3767 | G 2014 53",
    "eli": null,
    "title": "Gesetz über die Korporationen",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "177a",
-   "path": "177a",
+   "path": "srl/1/177a",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "178",
-   "path": "178",
+   "path": "srl/1/178",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Realkorporationsgemeinde Mauensee",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "178a",
-   "path": "178a",
+   "path": "srl/1/178a",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "178b",
-   "path": "178b",
+   "path": "srl/1/178b",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "178c",
-   "path": "178c",
+   "path": "srl/1/178c",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Realkorporationsgemeinde Hochdorf",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "179",
-   "path": "179",
+   "path": "srl/1/179",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Personalkorporationsgemeinde Honau",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "179a",
-   "path": "179a",
+   "path": "srl/1/179a",
    "id": "G K 2012 1950 | G 2012 221",
    "eli": null,
    "title": "Gesetz über die Aufhebung der Hintersässenkorporation Root",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "180",
-   "path": "180",
+   "path": "srl/1/180",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Vereinigung der Reinen Korporationsgemeinde Ermensee und der Gemischten Korporationsgemeinde Ermensee",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "180a",
-   "path": "180a",
+   "path": "srl/1/180a",
    "id": "G K 2009 1470 | G 2009 265",
    "eli": null,
    "title": "Gesetz über die Aufhebung der Realkorporationsgemeinde Richensee",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "181",
-   "path": "181",
+   "path": "srl/1/181",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Personalkorporationsgemeinde Adligenswil",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "182",
-   "path": "182",
+   "path": "srl/1/182",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Aufhebung der Personalkorporationsgemeinde Meggen",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "185",
-   "path": "185",
+   "path": "srl/1/185",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend Abtretung von Kollaturrechten an die Kirchgemeinden",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "187",
-   "path": "187",
+   "path": "srl/1/187",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "200-egzgb",
-   "path": "200-egzgb",
+   "path": "srl/2/200-egzgb",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "215",
-   "path": "215",
+   "path": "srl/2/215",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Handänderungs- und Hypothekarwesen",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "218",
-   "path": "218",
+   "path": "srl/2/218",
    "id": null,
    "eli": null,
    "title": "Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "255-beurkundungsgesetz-beurkg",
-   "path": "255-beurkundungsgesetz-beurkg",
+   "path": "srl/2/255-beurkundungsgesetz-beurkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlichen Beurkundungen",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "260-justizgesetz-jusg",
-   "path": "260-justizgesetz-jusg",
+   "path": "srl/2/260-justizgesetz-jusg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "280-anwaltsgesetz-anwg",
-   "path": "280-anwaltsgesetz-anwg",
+   "path": "srl/2/280-anwaltsgesetz-anwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Anwaltspatent und die Parteivertretung",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "290-egschkg",
-   "path": "290-egschkg",
+   "path": "srl/2/290-egschkg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "300-uestg",
-   "path": "300-uestg",
+   "path": "srl/3/300-uestg",
    "id": null,
    "eli": null,
    "title": "Übertretungsstrafgesetz",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "305-jvg",
-   "path": "305-jvg",
+   "path": "srl/3/305-jvg",
    "id": "G K 2015 2840 | G 2016 21",
    "eli": null,
    "title": "Gesetz über den Justizvollzug",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "350-polg",
-   "path": "350-polg",
+   "path": "srl/3/350-polg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Luzerner Polizei",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "370-bsg",
-   "path": "370-bsg",
+   "path": "srl/3/370-bsg",
    "id": "G K 2007 1747 | G 2007 271",
    "eli": null,
    "title": "Gesetz über den Bevölkerungsschutz",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "372-zsg",
-   "path": "372-zsg",
+   "path": "srl/3/372-zsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Zivilschutz",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "395-kantonales-landesversorgungsgesetz",
-   "path": "395-kantonales-landesversorgungsgesetz",
+   "path": "srl/3/395-kantonales-landesversorgungsgesetz",
    "id": "G K 2005 1584 | G 2005 313",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "400a-vbg",
-   "path": "400a-vbg",
+   "path": "srl/4/400a-vbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Volksschulbildung",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "402",
-   "path": "402",
+   "path": "srl/4/402",
    "id": null,
    "eli": null,
    "title": "Kulturförderungsgesetz",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "420",
-   "path": "420",
+   "path": "srl/4/420",
    "id": null,
    "eli": null,
    "title": "Bibliotheksgesetz",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "430-bwg",
-   "path": "430-bwg",
+   "path": "srl/4/430-bwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Berufsbildung und die Weiterbildung",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "501-gymbg",
-   "path": "501-gymbg",
+   "path": "srl/5/501-gymbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gymnasialbildung",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "515-ph-gesetz",
-   "path": "515-ph-gesetz",
+   "path": "srl/5/515-ph-gesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "539-universitatsgesetz-unig",
-   "path": "539-universitatsgesetz-unig",
+   "path": "srl/5/539-universitatsgesetz-unig",
    "id": null,
    "eli": null,
    "title": "Gesetz über die universitäre Hochschulbildung",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "575-stipendiengesetz",
-   "path": "575-stipendiengesetz",
+   "path": "srl/5/575-stipendiengesetz",
    "id": "G K 2013 3336 | G 2014 217",
    "eli": null,
    "title": "Gesetz über Ausbildungsbeiträge",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "585-archivgesetz",
-   "path": "585-archivgesetz",
+   "path": "srl/5/585-archivgesetz",
    "id": "G K 2003 1636 | G 2003 275",
    "eli": null,
    "title": "Gesetz über das Archivwesen",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "595-dschg",
-   "path": "595-dschg",
+   "path": "srl/5/595-dschg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Schutz der Kulturdenkmäler",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "600-flg",
-   "path": "600-flg",
+   "path": "srl/6/600-flg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Steuerung der Finanzen und Leistungen",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "601",
-   "path": "601",
+   "path": "srl/6/601",
    "id": null,
    "eli": null,
    "title": "Staatsbeitragsgesetz",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "610-fag",
-   "path": "610-fag",
+   "path": "srl/6/610-fag",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanzausgleich",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "615",
-   "path": "615",
+   "path": "srl/6/615",
    "id": null,
    "eli": null,
    "title": "Finanzkontrollgesetz",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "620-stg",
-   "path": "620-stg",
+   "path": "srl/6/620-stg",
    "id": null,
    "eli": null,
    "title": "Steuergesetz",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "630-estg",
-   "path": "630-estg",
+   "path": "srl/6/630-estg",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend die Erbschaftssteuern",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "645-hstg",
-   "path": "645-hstg",
+   "path": "srl/6/645-hstg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Handänderungssteuer",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "647-ggstg",
-   "path": "647-ggstg",
+   "path": "srl/6/647-ggstg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Grundstückgewinnsteuer",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "650-tourismusgesetz",
-   "path": "650-tourismusgesetz",
+   "path": "srl/6/650-tourismusgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über Abgaben und Beiträge im Tourismus",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "652",
-   "path": "652",
+   "path": "srl/6/652",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend die teilweise Abänderung des Steuergesetzes vom 30. November 1892",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "670",
-   "path": "670",
+   "path": "srl/6/670",
    "id": "G K 2013 1410 | G 2013 313",
    "eli": null,
    "title": "Gesetz über die Gewinnung von Bodenschätzen und die Nutzung des Untergrunds",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "677",
-   "path": "677",
+   "path": "srl/6/677",
    "id": "G G XVIII 620",
    "eli": null,
    "title": "Gesetz über das Salzregal",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "680-gebg",
-   "path": "680-gebg",
+   "path": "srl/6/680-gebg",
    "id": null,
    "eli": null,
    "title": "Gebührengesetz",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "690-umwandlungsgesetz",
-   "path": "690-umwandlungsgesetz",
+   "path": "srl/6/690-umwandlungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Umwandlung der Luzerner Kantonalbank in eine Aktiengesellschaft",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "700-egusg",
-   "path": "700-egusg",
+   "path": "srl/7/700-egusg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "702-eggschg",
-   "path": "702-eggschg",
+   "path": "srl/7/702-eggschg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "709a-nlg",
-   "path": "709a-nlg",
+   "path": "srl/7/709a-nlg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Natur- und Landschaftsschutz",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "720-fig",
-   "path": "720-fig",
+   "path": "srl/7/720-fig",
    "id": null,
    "eli": null,
    "title": "Fischereigesetz",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "725-kantonales-jagdgesetz-kjsg",
-   "path": "725-kantonales-jagdgesetz-kjsg",
+   "path": "srl/7/725-kantonales-jagdgesetz-kjsg",
    "id": null,
    "eli": null,
    "title": "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "730-entg",
-   "path": "730-entg",
+   "path": "srl/7/730-entg",
    "id": null,
    "eli": null,
    "title": "Enteignungsgesetz",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "735-pbg",
-   "path": "735-pbg",
+   "path": "srl/7/735-pbg",
    "id": null,
    "eli": null,
    "title": "Planungs- und Baugesetz",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "740-fsg",
-   "path": "740-fsg",
+   "path": "srl/7/740-fsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Feuerschutz",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "750-gvg",
-   "path": "750-gvg",
+   "path": "srl/7/750-gvg",
    "id": null,
    "eli": null,
    "title": "Gebäudeversicherungsgesetz",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "755-strg",
-   "path": "755-strg",
+   "path": "srl/7/755-strg",
    "id": null,
    "eli": null,
    "title": "Strassengesetz",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "758a-wegg",
-   "path": "758a-wegg",
+   "path": "srl/7/758a-wegg",
    "id": null,
    "eli": null,
    "title": "Weggesetz",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "760-wbg",
-   "path": "760-wbg",
+   "path": "srl/7/760-wbg",
    "id": null,
    "eli": null,
    "title": "Wasserbaugesetz",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "770-wnvg",
-   "path": "770-wnvg",
+   "path": "srl/7/770-wnvg",
    "id": null,
    "eli": null,
    "title": "Wassernutzungs- und Wasserversorgungsgesetz",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "772",
-   "path": "772",
+   "path": "srl/7/772",
    "id": "G K 2011 3379 | G 2012 101",
    "eli": null,
    "title": "Kantonales Stromversorgungsgesetz",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "773-keng",
-   "path": "773-keng",
+   "path": "srl/7/773-keng",
    "id": null,
    "eli": null,
    "title": "Kantonales Energiegesetz",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "775-ovg",
-   "path": "775-ovg",
+   "path": "srl/7/775-ovg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den öffentlichen Verkehr",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "776",
-   "path": "776",
+   "path": "srl/7/776",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "783-gvm",
-   "path": "783-gvm",
+   "path": "srl/7/783-gvm",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "788a",
-   "path": "788a",
+   "path": "srl/7/788a",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Schiffssteuer",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "800-gesg",
-   "path": "800-gesg",
+   "path": "srl/8/800-gesg",
    "id": null,
    "eli": null,
    "title": "Gesundheitsgesetz",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "800a",
-   "path": "800a",
+   "path": "srl/8/800a",
    "id": null,
    "eli": null,
    "title": "Spitalgesetz",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "804a-kantonales-sportforderungsgesetz",
-   "path": "804a-kantonales-sportforderungsgesetz",
+   "path": "srl/8/804a-kantonales-sportforderungsgesetz",
    "id": "G K 2013 3793 | G 2014 25",
    "eli": null,
    "title": "Gesetz über die Förderung von Sport und Bewegung",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "810-egfapg",
-   "path": "810-egfapg",
+   "path": "srl/8/810-egfapg",
    "id": "G G 2024-026",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "847",
-   "path": "847",
+   "path": "srl/8/847",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Tierseuchenkasse",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "848-hug",
-   "path": "848-hug",
+   "path": "srl/8/848-hug",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Halten von Hunden",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "851",
-   "path": "851",
+   "path": "srl/8/851",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt)",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "855",
-   "path": "855",
+   "path": "srl/8/855",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Ruhetage und die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "861",
-   "path": "861",
+   "path": "srl/8/861",
    "id": null,
    "eli": null,
    "title": "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "865-egkvg",
-   "path": "865-egkvg",
+   "path": "srl/8/865-egkvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "866-pramienverbilligungsgesetz",
-   "path": "866-pramienverbilligungsgesetz",
+   "path": "srl/8/866-pramienverbilligungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verbilligung von Prämien der Krankenversicherung",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "867-bpg",
-   "path": "867-bpg",
+   "path": "srl/8/867-bpg",
    "id": null,
    "eli": null,
    "title": "Betreuungs- und Pflegegesetz",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "880-gesetz-uber-das-sozialversicherungszentrum-sovzg",
-   "path": "880-gesetz-uber-das-sozialversicherungszentrum-sovzg",
+   "path": "srl/8/880-gesetz-uber-das-sozialversicherungszentrum-sovzg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "881",
-   "path": "881",
+   "path": "srl/8/881",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Ergänzungsleistungen zur AHV/IV",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "885-kantonales-familienzulagengesetz-fzg",
-   "path": "885-kantonales-familienzulagengesetz-fzg",
+   "path": "srl/8/885-kantonales-familienzulagengesetz-fzg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Familienzulagen",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "887-kinderbetreuungsgesetz-kibeg",
-   "path": "887-kinderbetreuungsgesetz-kibeg",
+   "path": "srl/8/887-kinderbetreuungsgesetz-kibeg",
    "id": "G G 2025-095",
    "eli": null,
    "title": "Gesetz über die familienergänzende Kinderbetreuung",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "890-avahg",
-   "path": "890-avahg",
+   "path": "srl/8/890-avahg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "892-shg",
-   "path": "892-shg",
+   "path": "srl/8/892-shg",
    "id": "G K 2015 867 | G 2015 253",
    "eli": null,
    "title": "Sozialhilfegesetz",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "893c-egohg",
-   "path": "893c-egohg",
+   "path": "srl/8/893c-egohg",
    "id": "G K 2009 2563 | G 2009 362",
    "eli": null,
    "title": "Einführungsgesetz zum Opferhilfegesetz des Bundes",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "894-seg",
-   "path": "894-seg",
+   "path": "srl/8/894-seg",
    "id": null,
    "eli": null,
    "title": "Gesetz über soziale Einrichtungen",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "897",
-   "path": "897",
+   "path": "srl/8/897",
    "id": null,
    "eli": null,
    "title": "Gesetz über Wohnbau- und Eigentumsförderung",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "898",
-   "path": "898",
+   "path": "srl/8/898",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Erhaltung von Wohnraum",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "900-stareg",
-   "path": "900-stareg",
+   "path": "srl/9/900-stareg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Standortförderung und die Regionalpolitik",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "902-klwg",
-   "path": "902-klwg",
+   "path": "srl/9/902-klwg",
    "id": null,
    "eli": null,
    "title": "Kantonales Landwirtschaftsgesetz",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "938",
-   "path": "938",
+   "path": "srl/9/938",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Viehversicherung",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "945-kwag",
-   "path": "945-kwag",
+   "path": "srl/9/945-kwag",
    "id": null,
    "eli": null,
    "title": "Kantonales Waldgesetz",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "955-gpg",
-   "path": "955-gpg",
+   "path": "srl/9/955-gpg",
    "id": null,
    "eli": null,
    "title": "Gewerbepolizeigesetz",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "980-gastgewerbegesetz-gag",
-   "path": "980-gastgewerbegesetz-gag",
+   "path": "srl/9/980-gastgewerbegesetz-gag",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "991-egbgs",
-   "path": "991-egbgs",
+   "path": "srl/9/991-egbgs",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Geldspiele",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "3-kbuv",
-   "path": "3-kbuv",
+   "path": "srl/3/3-kbuv",
    "id": null,
    "eli": null,
    "title": "Kantonale Bürgerrechtsverordnung",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "6",
-   "path": "6",
+   "path": "srl/6/6",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "8",
-   "path": "8",
+   "path": "srl/8/8",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "9",
-   "path": "9",
+   "path": "srl/9/9",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "12-e-voting-verordnung",
-   "path": "12-e-voting-verordnung",
+   "path": "srl/1/12-e-voting-verordnung",
    "id": "G K 2010 2171 | G 2010 196",
    "eli": null,
    "title": "Verordnung über die versuchsweise Einführung der elektronischen Stimmabgabe",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "13",
-   "path": "13",
+   "path": "srl/1/13",
    "id": "G G 2018-023",
    "eli": null,
    "title": "Verordnung über die elektronische Erfassung und Auszählung von Stimmzetteln bei Abstimmungen",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "25a-registerverordnung",
-   "path": "25a-registerverordnung",
+   "path": "srl/2/25a-registerverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Registergesetz",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "25c-owv",
-   "path": "25c-owv",
+   "path": "srl/2/25c-owv",
    "id": "G G 2025-093",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Datendrehscheibe und das Informationssystem Objektwesen",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "26a",
-   "path": "26a",
+   "path": "srl/2/26a",
    "id": null,
    "eli": null,
    "title": "Informatikverordnung",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "26b-informatiksicherheitsverordnung",
-   "path": "26b-informatiksicherheitsverordnung",
+   "path": "srl/2/26b-informatiksicherheitsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "26d-e-id-verordnung",
-   "path": "26d-e-id-verordnung",
+   "path": "srl/2/26d-e-id-verordnung",
    "id": "G G 2024-003",
    "eli": null,
    "title": "Verordnung über den Testbetrieb eines elektronischen Identitätsverwaltungssystems und eines Service-Portals",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "28b",
-   "path": "28b",
+   "path": "srl/2/28b",
    "id": null,
    "eli": null,
    "title": "Statistikverordnung",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "28c-gebuhrenverordnung-lustat",
-   "path": "28c-gebuhrenverordnung-lustat",
+   "path": "srl/2/28c-gebuhrenverordnung-lustat",
    "id": "G G 2007 493",
    "eli": null,
    "title": "Verordnung über die Gebühren für individuelle statistische Dienstleistungen von Lustat Statistik Luzern",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "28d",
-   "path": "28d",
+   "path": "srl/2/28d",
    "id": "G G 2011 314",
    "eli": null,
    "title": "Verordnung über die Bevölkerungsstatistik",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "28e",
-   "path": "28e",
+   "path": "srl/2/28e",
    "id": "G G 2013 54",
    "eli": null,
    "title": "Verordnung über die kantonalen Bevölkerungsbefragungen",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "28f",
-   "path": "28f",
+   "path": "srl/2/28f",
    "id": "G G 2009 65",
    "eli": null,
    "title": "Verordnung über die Gemeindefinanzstatistik",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "28g",
-   "path": "28g",
+   "path": "srl/2/28g",
    "id": "G G 2009 67",
    "eli": null,
    "title": "Verordnung über die Steuerstatistik",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "28h",
-   "path": "28h",
+   "path": "srl/2/28h",
    "id": "G G 2009 70",
    "eli": null,
    "title": "Verordnung über die Spitex-Statistik",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "28m",
-   "path": "28m",
+   "path": "srl/2/28m",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "29a-giv",
-   "path": "29a-giv",
+   "path": "srl/2/29a-giv",
    "id": null,
    "eli": null,
    "title": "Geoinformationsverordnung",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "36-organisationsverordnung-ov",
-   "path": "36-organisationsverordnung-ov",
+   "path": "srl/3/36-organisationsverordnung-ov",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "36a-informationsverordnung-infov",
-   "path": "36a-informationsverordnung-infov",
+   "path": "srl/3/36a-informationsverordnung-infov",
    "id": "G G 2017-087",
    "eli": null,
    "title": "Verordnung über die Information der Öffentlichkeit durch den Regierungsrat und die Verwaltung",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "36b-vvv",
-   "path": "36b-vvv",
+   "path": "srl/3/36b-vvv",
    "id": "G G 2017-088",
    "eli": null,
    "title": "Verordnung über das Vernehmlassungsverfahren",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "36c-organisationsreglement",
-   "path": "36c-organisationsreglement",
+   "path": "srl/3/36c-organisationsreglement",
    "id": "G G 2018-070",
    "eli": null,
    "title": "Reglement über die Aufbau- und Ablauforganisation interdepartementaler Gremien",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "37",
-   "path": "37",
+   "path": "srl/3/37",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "37a",
-   "path": "37a",
+   "path": "srl/3/37a",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Zuordnung der Anstalten zu den Departementen",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "38b-kdsv",
-   "path": "38b-kdsv",
+   "path": "srl/3/38b-kdsv",
    "id": null,
    "eli": null,
    "title": "Kantonale Datenschutzverordnung",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "39a",
-   "path": "39a",
+   "path": "srl/3/39a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Videoüberwachung",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "52-personalverordnung-pvo",
-   "path": "52-personalverordnung-pvo",
+   "path": "srl/5/52-personalverordnung-pvo",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Personalgesetz",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "52a",
-   "path": "52a",
+   "path": "srl/5/52a",
    "id": "G G 2010 401",
    "eli": null,
    "title": "Verordnung über die Wahlen und die übrigen personalrechtlichen Entscheide im Zuständigkeitsbereich des Kantonsgerichtes",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "53",
-   "path": "53",
+   "path": "srl/5/53",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Beschäftigung der persönlichen Mitarbeiter und Mitarbeiterinnen",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "54-sozialplan",
-   "path": "54-sozialplan",
+   "path": "srl/5/54-sozialplan",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Massnahmen bei einem grösseren Stellenabbau",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "55",
-   "path": "55",
+   "path": "srl/5/55",
    "id": "G K 2008 1160 | G 2008 272",
    "eli": null,
    "title": "Verordnung über die Eides- und Gelübdeformel",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "60",
-   "path": "60",
+   "path": "srl/6/60",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "61",
-   "path": "61",
+   "path": "srl/6/61",
    "id": "G G 2010 405",
    "eli": null,
    "title": "Verordnung über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "64",
-   "path": "64",
+   "path": "srl/6/64",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "73a-bvo",
-   "path": "73a-bvo",
+   "path": "srl/7/73a-bvo",
    "id": null,
    "eli": null,
    "title": "Besoldungsverordnung für das Staatspersonal",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "75-bvol",
-   "path": "75-bvol",
+   "path": "srl/7/75-bvol",
    "id": null,
    "eli": null,
    "title": "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "91",
-   "path": "91",
+   "path": "srl/9/91",
    "id": null,
    "eli": null,
    "title": "Verordnung über Vergütungen im Bildungswesen",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "104",
-   "path": "104",
+   "path": "srl/1/104",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der Amtsärzte und deren Stellvertreter",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "123",
-   "path": "123",
+   "path": "srl/1/123",
    "id": null,
    "eli": null,
    "title": "Verordnung über Entschädigungen an die Mitglieder vom Kantonsgericht bestellter Prüfungskommissionen und Aufsichtsbehörden",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "131-volupk",
-   "path": "131-volupk",
+   "path": "srl/1/131-volupk",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Luzerner Pensionskasse",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "135-lupk-reglement",
-   "path": "135-lupk-reglement",
+   "path": "srl/1/135-lupk-reglement",
    "id": "G G 2013 648",
    "eli": null,
    "title": "Reglement der Luzerner Pensionskasse",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "151-gv",
-   "path": "151-gv",
+   "path": "srl/1/151-gv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gemeinden im Kanton Luzern",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "152",
-   "path": "152",
+   "path": "srl/1/152",
    "id": "G G 2014 181",
    "eli": null,
    "title": "Verordnung über die Gemeindeaufsicht",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "155",
-   "path": "155",
+   "path": "srl/1/155",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schreibweise der Ortsnamen",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "161-fhgv",
-   "path": "161-fhgv",
+   "path": "srl/1/161-fhgv",
    "id": "G G 2017-006",
    "eli": null,
    "title": "Verordnung zum Gesetz über den Finanzhaushalt der Gemeinden",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "201",
-   "path": "201",
+   "path": "srl/2/201",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Zivilstandswesen",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "202",
-   "path": "202",
+   "path": "srl/2/202",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Stiftungsaufsicht",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "203",
-   "path": "203",
+   "path": "srl/2/203",
    "id": "G G 2014 176",
    "eli": null,
    "title": "Kantonale Verordnung über die Adoption",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "203a",
-   "path": "203a",
+   "path": "srl/2/203a",
    "id": "G G 2021-080",
    "eli": null,
    "title": "Verordnung über den Vollzug zivilgerichtlicher Anordnungen der elektronischen Überwachung zum Schutz vor Gewalt, Drohungen oder Nachstellungen",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "204",
-   "path": "204",
+   "path": "srl/2/204",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufnahme von Pflegekindern",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "205",
-   "path": "205",
+   "path": "srl/2/205",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "206",
-   "path": "206",
+   "path": "srl/2/206",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Kindes- und Erwachsenenschutz",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "210",
-   "path": "210",
+   "path": "srl/2/210",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Verfahren in Erbschaftsfällen",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "216",
-   "path": "216",
+   "path": "srl/2/216",
    "id": null,
    "eli": null,
    "title": "Verordnung über die freiwilligen öffentlichen Versteigerungen",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "218a",
-   "path": "218a",
+   "path": "srl/2/218a",
    "id": "G G 2014 178",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "219b",
-   "path": "219b",
+   "path": "srl/2/219b",
    "id": "G G 2003 58",
    "eli": null,
    "title": "Verordnung über die Anzeige eines Tierfundes",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "222",
-   "path": "222",
+   "path": "srl/2/222",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Viehverpfändung",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "226-kantonale-grundbuchverordnung",
-   "path": "226-kantonale-grundbuchverordnung",
+   "path": "srl/2/226-kantonale-grundbuchverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation des Grundbuchwesens",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "226a-it-grundbuch-verordnung",
-   "path": "226a-it-grundbuch-verordnung",
+   "path": "srl/2/226a-it-grundbuch-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Führung des Grundbuchs mittels Informatik",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "228-grundbuchgebuhrentarif-gbgt",
-   "path": "228-grundbuchgebuhrentarif-gbgt",
+   "path": "srl/2/228-grundbuchgebuhrentarif-gbgt",
    "id": "G G 2015 174",
    "eli": null,
    "title": "Verordnung über die Grundbuchgebühren",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "256-beurkundungsverordnung-beurkv",
-   "path": "256-beurkundungsverordnung-beurkv",
+   "path": "srl/2/256-beurkundungsverordnung-beurkv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die öffentlichen Beurkundungen",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "257",
-   "path": "257",
+   "path": "srl/2/257",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Prüfung der Notare",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "258-beurkgebv",
-   "path": "258-beurkgebv",
+   "path": "srl/2/258-beurkgebv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Beurkundungsgebühren",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "262-justizverordnung-jusv",
-   "path": "262-justizverordnung-jusv",
+   "path": "srl/2/262-justizverordnung-jusv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "265-justiz-kostenverordnung-juskv",
-   "path": "265-justiz-kostenverordnung-juskv",
+   "path": "srl/2/265-justiz-kostenverordnung-juskv",
    "id": "G G 2013 116",
    "eli": null,
    "title": "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "271",
-   "path": "271",
+   "path": "srl/2/271",
    "id": "G G 2010 347",
    "eli": null,
    "title": "Verordnung über die Mediation im Jugendstrafverfahren",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "275",
-   "path": "275",
+   "path": "srl/2/275",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Staatsanwaltschaft",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "281-aav",
-   "path": "281-aav",
+   "path": "srl/2/281-aav",
    "id": "G G 2002 149",
    "eli": null,
    "title": "Verordnung betreffend die Aufsicht über die Anwältinnen und Anwälte",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "282-apv",
-   "path": "282-apv",
+   "path": "srl/2/282-apv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "290a",
-   "path": "290a",
+   "path": "srl/2/290a",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "314-kobv",
-   "path": "314-kobv",
+   "path": "srl/3/314-kobv",
    "id": null,
    "eli": null,
    "title": "Kantonale Ordnungsbussenverordnung",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "327-jvv",
-   "path": "327-jvv",
+   "path": "srl/3/327-jvv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Justizvollzug",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "351-polv",
-   "path": "351-polv",
+   "path": "srl/3/351-polv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Luzerner Polizei",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "356-ksmsv",
-   "path": "356-ksmsv",
+   "path": "srl/3/356-ksmsv",
    "id": "G G 2025-059",
    "eli": null,
    "title": "Kantonale Verordnung über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "364",
-   "path": "364",
+   "path": "srl/3/364",
    "id": "G G 1999 333",
    "eli": null,
    "title": "Verordnung über die Zuständigkeit im militärischen Disziplinarstrafrecht",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "371",
-   "path": "371",
+   "path": "srl/3/371",
    "id": "G G 2008 143",
    "eli": null,
    "title": "Verordnung über den Bevölkerungsschutz",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "372a",
-   "path": "372a",
+   "path": "srl/3/372a",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Zivilschutz",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "372c",
-   "path": "372c",
+   "path": "srl/3/372c",
    "id": "G G 2020-096",
    "eli": null,
    "title": "Verordnung zur Einführung des am 20. Dezember 2019 geänderten Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "373",
-   "path": "373",
+   "path": "srl/3/373",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Gebührenbezug im Zivilschutz",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "385",
-   "path": "385",
+   "path": "srl/3/385",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "390-erwerbsersatzordnung",
-   "path": "390-erwerbsersatzordnung",
+   "path": "srl/3/390-erwerbsersatzordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Einführung des Bundesgesetzes über die Erwerbsausfallentschädigungen an Wehrpflichtige",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "396-kantonale-landesversorgungsverordnung",
-   "path": "396-kantonale-landesversorgungsverordnung",
+   "path": "srl/3/396-kantonale-landesversorgungsverordnung",
    "id": "G G 2005 353",
    "eli": null,
    "title": "Verordnung über die wirtschaftliche Landesversorgung",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "405-volksschulbildungsverordnung-vbv",
-   "path": "405-volksschulbildungsverordnung-vbv",
+   "path": "srl/4/405-volksschulbildungsverordnung-vbv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Volksschulbildung",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "405a",
-   "path": "405a",
+   "path": "srl/4/405a",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Beurteilung der Lernenden in der Volksschule",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "405b",
-   "path": "405b",
+   "path": "srl/4/405b",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Übertrittsverfahren in der Volksschule",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "406",
-   "path": "406",
+   "path": "srl/4/406",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Förderangebote der Volksschule",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "408",
-   "path": "408",
+   "path": "srl/4/408",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schuldienste",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "409",
-   "path": "409",
+   "path": "srl/4/409",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Sonderschulung",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "415",
-   "path": "415",
+   "path": "srl/4/415",
    "id": "G G 2010 67",
    "eli": null,
    "title": "Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "421",
-   "path": "421",
+   "path": "srl/4/421",
    "id": null,
    "eli": null,
    "title": "Verordnung über das kantonale Bibliotheksangebot",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "432",
-   "path": "432",
+   "path": "srl/4/432",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "438",
-   "path": "438",
+   "path": "srl/4/438",
    "id": null,
    "eli": null,
    "title": "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "444",
-   "path": "444",
+   "path": "srl/4/444",
    "id": null,
    "eli": null,
    "title": "Reglement über die Berufsmaturität",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "502-gymbv",
-   "path": "502-gymbv",
+   "path": "srl/5/502-gymbv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Gymnasialbildung",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "503",
-   "path": "503",
+   "path": "srl/5/503",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "506",
-   "path": "506",
+   "path": "srl/5/506",
    "id": "G G 2008 164",
    "eli": null,
    "title": "Reglement für die Maturitätsprüfungen im Kanton Luzern",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "506a",
-   "path": "506a",
+   "path": "srl/5/506a",
    "id": "G G 2008 172",
    "eli": null,
    "title": "Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "506b",
-   "path": "506b",
+   "path": "srl/5/506b",
    "id": null,
    "eli": null,
    "title": "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "515a-pvo-ph-luzern",
-   "path": "515a-pvo-ph-luzern",
+   "path": "srl/5/515a-pvo-ph-luzern",
    "id": "G G 2022-034",
    "eli": null,
    "title": "Personalverordnung der Pädagogischen Hochschule Luzern",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "516a-ph-ausbildungsreglement",
-   "path": "516a-ph-ausbildungsreglement",
+   "path": "srl/5/516a-ph-ausbildungsreglement",
    "id": null,
    "eli": null,
    "title": "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "516b-ph-weiterbildungsreglement",
-   "path": "516b-ph-weiterbildungsreglement",
+   "path": "srl/5/516b-ph-weiterbildungsreglement",
    "id": "G G 2013 468",
    "eli": null,
    "title": "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "516c-ph-berufsbildungsreglement",
-   "path": "516c-ph-berufsbildungsreglement",
+   "path": "srl/5/516c-ph-berufsbildungsreglement",
    "id": "G G 2014 168",
    "eli": null,
    "title": "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "518",
-   "path": "518",
+   "path": "srl/5/518",
    "id": "G G 2015 37",
    "eli": null,
    "title": "Reglement für die Verwendung von Drittmitteln an der Pädagogischen Hochschule Luzern",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "518a",
-   "path": "518a",
+   "path": "srl/5/518a",
    "id": "G G 2017-113",
    "eli": null,
    "title": "Verordnung über die Offenlegung von Drittmitteln der Pädagogischen Hochschule Luzern",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "520c",
-   "path": "520c",
+   "path": "srl/5/520c",
    "id": null,
    "eli": null,
    "title": "Personalverordnung der Hochschule Luzern, FH Zentralschweiz",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "520e-gebuhrenverordnung-hslu-gebvo-hslu",
-   "path": "520e-gebuhrenverordnung-hslu-gebvo-hslu",
+   "path": "srl/5/520e-gebuhrenverordnung-hslu-gebvo-hslu",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "520f",
-   "path": "520f",
+   "path": "srl/5/520f",
    "id": null,
    "eli": null,
    "title": "Reglement zum Fundraising der Hochschule Luzern, FH Zentralschweiz",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "524",
-   "path": "524",
+   "path": "srl/5/524",
    "id": "G G 2014 289",
    "eli": null,
    "title": "Reglement zur wissenschaftlichen Integrität und zur guten wissenschaftlichen Praxis der Hochschule Luzern, FH Zentralschweiz",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "539a",
-   "path": "539a",
+   "path": "srl/5/539a",
    "id": null,
    "eli": null,
    "title": "Personalverordnung der Universität Luzern",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "539d",
-   "path": "539d",
+   "path": "srl/5/539d",
    "id": null,
    "eli": null,
    "title": "Berufungsreglement der Universität Luzern",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "539e",
-   "path": "539e",
+   "path": "srl/5/539e",
    "id": null,
    "eli": null,
    "title": "Rahmenreglement für die Institute, Zentren und Akademien der Fakultäten der Universität Luzern",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "539g",
-   "path": "539g",
+   "path": "srl/5/539g",
    "id": "G G 2013 205",
    "eli": null,
    "title": "Reglement über die wissenschaftlichen Assistentinnen und Assistenten an der Universität Luzern",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "539h",
-   "path": "539h",
+   "path": "srl/5/539h",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "539i",
-   "path": "539i",
+   "path": "srl/5/539i",
    "id": "G G 2014 15",
    "eli": null,
    "title": "Rahmenreglement für die Weiterbildung an der Universität Luzern",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "539j",
-   "path": "539j",
+   "path": "srl/5/539j",
    "id": "G G 2023-064",
    "eli": null,
    "title": "Reglement betreffend die Weiterbeschäftigung an der Universität Luzern nach der Erfüllung des 65. Altersjahres",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "539k-integritatsreglement-unilu",
-   "path": "539k-integritatsreglement-unilu",
+   "path": "srl/5/539k-integritatsreglement-unilu",
    "id": "G G 2015 356",
    "eli": null,
    "title": "Reglement über die wissenschaftliche Integrität in der Forschung und die gute wissenschaftliche Praxis an der Universität Luzern",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "539l",
-   "path": "539l",
+   "path": "srl/5/539l",
    "id": "G G 2017-114",
    "eli": null,
    "title": "Verordnung über die Offenlegung von Drittmitteln der Universität Luzern",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "539m",
-   "path": "539m",
+   "path": "srl/5/539m",
    "id": "G G 2022-044",
    "eli": null,
    "title": "Organisationsreglement für die Weiterbildungsakademie der Universität Luzern",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "539n-rsb-unilu",
-   "path": "539n-rsb-unilu",
+   "path": "srl/5/539n-rsb-unilu",
    "id": "G G 2023-012",
    "eli": null,
    "title": "Reglement zum Schutz vor sexueller Belästigung an der Universität Luzern",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "539o-fundraising-policy-unilu",
-   "path": "539o-fundraising-policy-unilu",
+   "path": "srl/5/539o-fundraising-policy-unilu",
    "id": "G G 2023-048",
    "eli": null,
    "title": "Reglement über die Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen (Fundraising) an der Universität Luzern",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "539p-ethik-board-reglement",
-   "path": "539p-ethik-board-reglement",
+   "path": "srl/5/539p-ethik-board-reglement",
    "id": "G G 2023-066",
    "eli": null,
    "title": "Reglement zur Gewährleistung der Integrität von Studienteilnehmenden",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "539q",
-   "path": "539q",
+   "path": "srl/5/539q",
    "id": "G G 2023-106",
    "eli": null,
    "title": "Organisationsreglement zur Ermittlung des Antrages für die Wahl der Rektorin oder des Rektors",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "539s",
-   "path": "539s",
+   "path": "srl/5/539s",
    "id": "G G 2024-011",
    "eli": null,
    "title": "Reglement zur Verleihung von Titeln an der Universität Luzern",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "539u-reglement-ausstand-unilu",
-   "path": "539u-reglement-ausstand-unilu",
+   "path": "srl/5/539u-reglement-ausstand-unilu",
    "id": "G G 2024-038",
    "eli": null,
    "title": "Reglement betreffend Ausstand in Berufungs- und Beförderungsverfahren sowie in Verfahren auf Verleihung von Titeln",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "540a-fakultatsreglement-rf",
-   "path": "540a-fakultatsreglement-rf",
+   "path": "srl/5/540a-fakultatsreglement-rf",
    "id": null,
    "eli": null,
    "title": "Reglement der Rechtswissenschaftlichen Fakultät der Universität Luzern",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "540d",
-   "path": "540d",
+   "path": "srl/5/540d",
    "id": "G G 2008 497",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «Judikative»",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "540e",
-   "path": "540e",
+   "path": "srl/5/540e",
    "id": "G G 2010 471",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Agrarrecht» der Universität Luzern",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "540i",
-   "path": "540i",
+   "path": "srl/5/540i",
    "id": "G G 2013 19",
    "eli": null,
    "title": "Reglement über den Zertifikatsstudiengang «Arbitration»",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "540k",
-   "path": "540k",
+   "path": "srl/5/540k",
    "id": "G G 2013 365",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "540l",
-   "path": "540l",
+   "path": "srl/5/540l",
    "id": "G G 2013 372",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «Wirtschaftsstrafrecht» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Wirtschaftsstrafrecht der Universität Luzern); CAS WISTRA",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "540m",
-   "path": "540m",
+   "path": "srl/5/540m",
    "id": "G G 2013 379",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «CAS Forensics II» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics II der Universität Luzern); CAS Forensics II",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "540o",
-   "path": "540o",
+   "path": "srl/5/540o",
    "id": "G G 2016 198",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «Forensische Psychiatrie und Psychologie» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensischer Psychiatrie und Psychologie der Universität Luzern); CAS Forensische Psychiatrie und Psychologie",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "540p",
-   "path": "540p",
+   "path": "srl/5/540p",
    "id": "G G 2021-074",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Krankenversicherungsrecht an der Rechtswissenschaftlichen Fakultät der Universität Luzern» (CAS Krankenversicherungsrecht)",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "540q",
-   "path": "540q",
+   "path": "srl/5/540q",
    "id": "G G 2021-075",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Privatversicherungsrecht an der Rechtswissenschaftlichen Fakultät der Universität Luzern» (CAS Privatversicherungsrecht)",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "540r-organisationsreglement-ccr",
-   "path": "540r-organisationsreglement-ccr",
+   "path": "srl/5/540r-organisationsreglement-ccr",
    "id": "G G 2024-068",
    "eli": null,
    "title": "Organisationsreglement Zentrum für Konflikt und Verfahren",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "540s-organisationsreglement-cls",
-   "path": "540s-organisationsreglement-cls",
+   "path": "srl/5/540s-organisationsreglement-cls",
    "id": "G G 2025-040",
    "eli": null,
    "title": "Organisationsreglement Center for Law and Sustainability CLS (Zentrum für Recht und Nachhaltigkeit)",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "540t",
-   "path": "540t",
+   "path": "srl/5/540t",
    "id": "G G 2025-079",
    "eli": null,
    "title": "Organisationsreglement Institut für Justizforschung (IJF)",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "541-fakultatsreglement-tf",
-   "path": "541-fakultatsreglement-tf",
+   "path": "srl/5/541-fakultatsreglement-tf",
    "id": "G G 2013 427",
    "eli": null,
    "title": "Reglement der Theologischen Fakultät der Universität Luzern",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "541aa-cas-as",
-   "path": "541aa-cas-as",
+   "path": "srl/5/541aa-cas-as",
    "id": "G G 2025-061",
    "eli": null,
    "title": "Reglement über das Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Aufsuchender Seelsorge mit Schwerpunkt Armeeseelsorge» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "541ab",
-   "path": "541ab",
+   "path": "srl/5/541ab",
    "id": "G G 2025-081",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «CAS in Werteorientierter Führung – Kloster auf Zeit» der Theologischen Fakultät der Universität Luzern",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "541ac-reglement-cas-leadsustain",
-   "path": "541ac-reglement-cas-leadsustain",
+   "path": "srl/5/541ac-reglement-cas-leadsustain",
    "id": "G G 2025-076",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «CAS in Leadership & Sustainability: Purpose in Action» der Theologischen Fakultät der Universität Luzern",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "541b",
-   "path": "541b",
+   "path": "srl/5/541b",
    "id": null,
    "eli": null,
    "title": "Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "541c",
-   "path": "541c",
+   "path": "srl/5/541c",
    "id": "G G 2000 316",
    "eli": null,
    "title": "Reglement für das Institut für Liturgiewissenschaft",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "541e",
-   "path": "541e",
+   "path": "srl/5/541e",
    "id": null,
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang Lebensweltorientierte Seelsorge an der Theologischen Fakultät der Universität Luzern",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "541f",
-   "path": "541f",
+   "path": "srl/5/541f",
    "id": null,
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Partnerschafts-, Ehe- und Familienpastoral» an der Theologischen Fakultät der Universität Luzern",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "541l",
-   "path": "541l",
+   "path": "srl/5/541l",
    "id": "G G 2017-003",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Religionspädagogische Leitungsfunktionen» an der Theologischen Fakultät der Universität Luzern",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "541m",
-   "path": "541m",
+   "path": "srl/5/541m",
    "id": "G G 2017-004",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Katechese» an der Theologischen Fakultät der Universität Luzern",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "541n",
-   "path": "541n",
+   "path": "srl/5/541n",
    "id": "G G 2017-005",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Religionsunterricht» an der Theologischen Fakultät der Universität Luzern",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "541p-cas-kirchliche-jugendarbeit-und-gemeindeanimation",
-   "path": "541p-cas-kirchliche-jugendarbeit-und-gemeindeanimation",
+   "path": "srl/5/541p-cas-kirchliche-jugendarbeit-und-gemeindeanimation",
    "id": "G G 2021-025",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Kirchliche Jugendarbeit und Gemeindeanimation» an der Theologischen Fakultät der Universität Luzern",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "541q-cas-lebens-und-glaubensfragen-spirituell-begleiten",
-   "path": "541q-cas-lebens-und-glaubensfragen-spirituell-begleiten",
+   "path": "srl/5/541q-cas-lebens-und-glaubensfragen-spirituell-begleiten",
    "id": "G G 2021-047",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Lebens- und Glaubensfragen spirituell begleiten» an der Theologischen Fakultät der Universität Luzern",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "541r",
-   "path": "541r",
+   "path": "srl/5/541r",
    "id": "G G 2023-043",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Christianity» der Theologischen Fakultät der Universität Luzern",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "541s",
-   "path": "541s",
+   "path": "srl/5/541s",
    "id": "G G 2023-044",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Islam» der Theologischen Fakultät der Universität Luzern",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "541t",
-   "path": "541t",
+   "path": "srl/5/541t",
    "id": "G G 2023-045",
    "eli": null,
    "title": "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Philosophy, Theology and Judaism» der Theologischen Fakultät der Universität Luzern",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "541u-reglement-cas-refllead",
-   "path": "541u-reglement-cas-refllead",
+   "path": "srl/5/541u-reglement-cas-refllead",
    "id": "G G 2024-017",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «CAS Reflective Leadership» der Theologischen Fakultät der Universität Luzern",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "541v-reglement-cas-leadpurp",
-   "path": "541v-reglement-cas-leadpurp",
+   "path": "srl/5/541v-reglement-cas-leadpurp",
    "id": "G G 2024-018",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «CAS Leadership & Purpose» der Theologischen Fakultät der Universität Luzern",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "541w-reglement-mas-leadpurp",
-   "path": "541w-reglement-mas-leadpurp",
+   "path": "srl/5/541w-reglement-mas-leadpurp",
    "id": "G G 2024-016",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «MAS Leadership & Purpose» der Theologischen Fakultät der Universität Luzern",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "541x-institutsreglement-ise",
-   "path": "541x-institutsreglement-ise",
+   "path": "srl/5/541x-institutsreglement-ise",
    "id": "G G 2025-006",
    "eli": null,
    "title": "Organisationsreglement des Instituts für Sozialethik ISE",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "541y-institutsreglement-rpi",
-   "path": "541y-institutsreglement-rpi",
+   "path": "srl/5/541y-institutsreglement-rpi",
    "id": "G G 2025-005",
    "eli": null,
    "title": "Organisationsreglement des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "541z",
-   "path": "541z",
+   "path": "srl/5/541z",
    "id": "G G 2025-062",
    "eli": null,
    "title": "Organisationsreglement des Instituts für Jüdisch-Christliche Forschung (IJCF) der Universität Luzern",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "542-fakultatsreglement-ksf",
-   "path": "542-fakultatsreglement-ksf",
+   "path": "srl/5/542-fakultatsreglement-ksf",
    "id": null,
    "eli": null,
    "title": "Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "542f-wbr-unilu-mas-philosophy-management",
-   "path": "542f-wbr-unilu-mas-philosophy-management",
+   "path": "srl/5/542f-wbr-unilu-mas-philosophy-management",
    "id": null,
    "eli": null,
    "title": "Reglement über den Master of Advanced Studies in Philosophy + Management an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "542l",
-   "path": "542l",
+   "path": "srl/5/542l",
    "id": null,
    "eli": null,
    "title": "Reglement über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "542o",
-   "path": "542o",
+   "path": "srl/5/542o",
    "id": "G G 2013 47",
    "eli": null,
    "title": "Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "542q-wbr-unilu-cas-lead",
-   "path": "542q-wbr-unilu-cas-lead",
+   "path": "srl/5/542q-wbr-unilu-cas-lead",
    "id": "G G 2021-048",
    "eli": null,
    "title": "Reglement über das Weiterbildungsangebot «CAS Leadership & Excellence in Argumentation + Diskurs (LEAD)» der Universität Luzern",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "542r-or-c-cpel",
-   "path": "542r-or-c-cpel",
+   "path": "srl/5/542r-or-c-cpel",
    "id": "G G 2024-040",
    "eli": null,
    "title": "Organisationsreglement Center for Climate Politics, Economics and Law - C‑CPEL",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "542s-organisationsreglement-zrf",
-   "path": "542s-organisationsreglement-zrf",
+   "path": "srl/5/542s-organisationsreglement-zrf",
    "id": "G G 2025-038",
    "eli": null,
    "title": "Organisationsreglement des Zentrums Religionsforschung der Kultur- und Sozialwissenschaftlichen Fakultät und der Theologischen Fakultät",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "543c-reglement-cas-hsd",
-   "path": "543c-reglement-cas-hsd",
+   "path": "srl/5/543c-reglement-cas-hsd",
    "id": "G G 2025-037",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «CAS in Hochschuldidaktik» des Zentrums Lehre der Universität Luzern",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "544-schulgeldverordnung",
-   "path": "544-schulgeldverordnung",
+   "path": "srl/5/544-schulgeldverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "545-fakultatsreglement-wf",
-   "path": "545-fakultatsreglement-wf",
+   "path": "srl/5/545-fakultatsreglement-wf",
    "id": "G G 2016 93",
    "eli": null,
    "title": "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "545c-reglement-mas-in-humanitarian-leadership",
-   "path": "545c-reglement-mas-in-humanitarian-leadership",
+   "path": "srl/5/545c-reglement-mas-in-humanitarian-leadership",
    "id": "G G 2017-121",
    "eli": null,
    "title": "Reglement über die Weiterbildungsangebote «MAS in Humanitarian Leadership» der Universität Luzern in Kooperation mit dem Internationalen Komitee vom Roten Kreuz, «CAS in Leading by Example», «CAS in Leading High Performing and Multidisciplinary Teams» und «CAS in Leading Complex Operations and Transformations»",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "545d",
-   "path": "545d",
+   "path": "srl/5/545d",
    "id": "G G 2017-122",
    "eli": null,
    "title": "Reglement über die Weiterbildungsangebote «MAS in Effective Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee, «CAS in Decision Making and Leadership», «CAS in Information Management and Leadership», «CAS in Human Factors and Leadership», «CAS in Decisive Leadership» und «CAS in Human Potential and Leadership»",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "545f",
-   "path": "545f",
+   "path": "srl/5/545f",
    "id": "G G 2020-100",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Growth and Transformation» des Instituts für Marketing and Analytics der Universität Luzern (IMA)",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "545g",
-   "path": "545g",
+   "path": "srl/5/545g",
    "id": "G G 2021-027",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Ecosystem Management» des Instituts für Marketing and Analytics der Universität Luzern (IMA)",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "545h",
-   "path": "545h",
+   "path": "srl/5/545h",
    "id": "G G 2021-028",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Innovation Implementation» des Instituts für Marketing and Analytics der Universität Luzern (IMA)",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "545j-cas-artificial-intelligence-management-for-business-value",
-   "path": "545j-cas-artificial-intelligence-management-for-business-value",
+   "path": "srl/5/545j-cas-artificial-intelligence-management-for-business-value",
    "id": "G G 2023-014",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value der Universität Luzern»",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "545k-reglement-mas-moit",
-   "path": "545k-reglement-mas-moit",
+   "path": "srl/5/545k-reglement-mas-moit",
    "id": "G G 2023-069",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «MAS in Management of Innovative Technologies» des Instituts für Marketing und Analytics der Universität Luzern (IMA) in Kooperation mit der Hochschule Luzern (HSLU)",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "545l-reglement-mas-modi",
-   "path": "545l-reglement-mas-modi",
+   "path": "srl/5/545l-reglement-mas-modi",
    "id": "G G 2023-075",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «MAS in Management of Digital Innovation» des Instituts für Marketing und Analytics der Universität Luzern",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "545m",
-   "path": "545m",
+   "path": "srl/5/545m",
    "id": "G G 2024-078",
    "eli": null,
    "title": "Reglement über das Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Innovation Management» des Instituts für Marketing und Analytics der Universität Luzern (IMA)",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "545n",
-   "path": "545n",
+   "path": "srl/5/545n",
    "id": "G G 2026-020",
    "eli": null,
    "title": "Organisationsreglement Institut für Marketing und Analytics (IMA)",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "546-fakultatsreglement-gmf",
-   "path": "546-fakultatsreglement-gmf",
+   "path": "srl/5/546-fakultatsreglement-gmf",
    "id": "G G 2019-016",
    "eli": null,
    "title": "Reglement der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "546a",
-   "path": "546a",
+   "path": "srl/5/546a",
    "id": "G G 2018-107",
    "eli": null,
    "title": "Reglement über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "546d",
-   "path": "546d",
+   "path": "srl/5/546d",
    "id": "G G 2020-006",
    "eli": null,
    "title": "Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "546h",
-   "path": "546h",
+   "path": "srl/5/546h",
    "id": "G G 2023-070",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Patientenzentriertem Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "546i-organisationsreglement-chpe",
-   "path": "546i-organisationsreglement-chpe",
+   "path": "srl/5/546i-organisationsreglement-chpe",
    "id": "G G 2025-009",
    "eli": null,
    "title": "Organisationsreglement für das Zentrum für Gesundheit, Politik und Ökonomie bzw. Center for Health, Policy, and Economics (CHPE)",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "546j",
-   "path": "546j",
+   "path": "srl/5/546j",
    "id": "G G 2025-013",
    "eli": null,
    "title": "Organisationsreglement für das Zentrum für Rehabilitation in globalen Gesundheitssystemen",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "546k",
-   "path": "546k",
+   "path": "srl/5/546k",
    "id": "G G 2025-010",
    "eli": null,
    "title": "Organisationsreglement für das Zentrum für Hausarztmedizin und Community Care",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "546l",
-   "path": "546l",
+   "path": "srl/5/546l",
    "id": "G G 2025-011",
    "eli": null,
    "title": "Organisationsreglement für das Competence Center for Health Data Science",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "546m",
-   "path": "546m",
+   "path": "srl/5/546m",
    "id": "G G 2025-012",
    "eli": null,
    "title": "Organisationsreglement für das Competence Center for Learning Health Systems",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "547-fakultatsreglement-vpf",
-   "path": "547-fakultatsreglement-vpf",
+   "path": "srl/5/547-fakultatsreglement-vpf",
    "id": "G G 2024-043",
    "eli": null,
    "title": "Reglement der Fakultät für Verhaltenswissenschaften und Psychologie an der Universität Luzern",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "547c",
-   "path": "547c",
+   "path": "srl/5/547c",
    "id": "G G 2024-015",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Master of Advanced Studies (MAS) in Prozessbasierter Psychotherapie» der Universität Luzern",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "547d-reglement-cas-tgt",
-   "path": "547d-reglement-cas-tgt",
+   "path": "srl/5/547d-reglement-cas-tgt",
    "id": "G G 2025-003",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Tiergestützter Therapie» der Universität Luzern",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "547e",
-   "path": "547e",
+   "path": "srl/5/547e",
    "id": "G G 2025-039",
    "eli": null,
    "title": "Organisationsreglement Institut für Verhaltensforschung (Institute for Behavioural Research)",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "547f",
-   "path": "547f",
+   "path": "srl/5/547f",
    "id": "G G 2026-005",
    "eli": null,
    "title": "Organisationsreglement Zentrum für Psychotherapie (Center for Psychotherapy)",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "547g-reglement-mas-kvt",
-   "path": "547g-reglement-mas-kvt",
+   "path": "srl/5/547g-reglement-mas-kvt",
    "id": "G G 2026-018",
    "eli": null,
    "title": "Reglement zum Weiterbildungsangebot «Master of Advanced Studies (MAS) in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder, Jugendliche und junge Erwachsene der Universitäten Freiburg, Bern, Luzern und Zürich»",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "575a-stipendienverordnung",
-   "path": "575a-stipendienverordnung",
+   "path": "srl/5/575a-stipendienverordnung",
    "id": "G G 2014 227",
    "eli": null,
    "title": "Verordnung zum Gesetz über Ausbildungsbeiträge",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "586-archivverordnung",
-   "path": "586-archivverordnung",
+   "path": "srl/5/586-archivverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Archivgesetz",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "595a",
-   "path": "595a",
+   "path": "srl/5/595a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über den Schutz der Kulturdenkmäler",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "597-museumsreglement",
-   "path": "597-museumsreglement",
+   "path": "srl/5/597-museumsreglement",
    "id": null,
    "eli": null,
    "title": "Reglement für das Museum Luzern",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "597a",
-   "path": "597a",
+   "path": "srl/5/597a",
    "id": null,
    "eli": null,
    "title": "Reglement über die Benützung des Schlachtfeldes von Sempach",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "598-kulturforderungsverordnung",
-   "path": "598-kulturforderungsverordnung",
+   "path": "srl/5/598-kulturforderungsverordnung",
    "id": "G G 2007 399",
    "eli": null,
    "title": "Verordnung zum Kulturförderungsgesetz",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "600a-flv",
-   "path": "600a-flv",
+   "path": "srl/6/600a-flv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "611-fav",
-   "path": "611-fav",
+   "path": "srl/6/611-fav",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Finanzausgleich",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "621-stv",
-   "path": "621-stv",
+   "path": "srl/6/621-stv",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "624-qstv",
-   "path": "624-qstv",
+   "path": "srl/6/624-qstv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Quellensteuer",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "665",
-   "path": "665",
+   "path": "srl/6/665",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die direkte Bundessteuer",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "666",
-   "path": "666",
+   "path": "srl/6/666",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Verrechnungssteuer",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "667",
-   "path": "667",
+   "path": "srl/6/667",
    "id": null,
    "eli": null,
    "title": "Verordnung über die pauschale Steueranrechnung",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "682",
-   "path": "682",
+   "path": "srl/6/682",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Gebührenbezug der Luzerner Polizei",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "687",
-   "path": "687",
+   "path": "srl/6/687",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Gebührenbezug der Gemeinden",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "688",
-   "path": "688",
+   "path": "srl/6/688",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung im Steuerwesen",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "701-usv",
-   "path": "701-usv",
+   "path": "srl/7/701-usv",
    "id": null,
    "eli": null,
    "title": "Umweltschutzverordnung",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "701a",
-   "path": "701a",
+   "path": "srl/7/701a",
    "id": "G G 2006 400",
    "eli": null,
    "title": "Smog-Verordnung",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "703-kantonale-gewasserschutzverordnung-kgschv",
-   "path": "703-kantonale-gewasserschutzverordnung-kgschv",
+   "path": "srl/7/703-kantonale-gewasserschutzverordnung-kgschv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "703a",
-   "path": "703a",
+   "path": "srl/7/703a",
    "id": "G G 2015 111",
    "eli": null,
    "title": "Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "705",
-   "path": "705",
+   "path": "srl/7/705",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "711",
-   "path": "711",
+   "path": "srl/7/711",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "711b",
-   "path": "711b",
+   "path": "srl/7/711b",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze des Mauensees und seiner Ufer",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "711c",
-   "path": "711c",
+   "path": "srl/7/711c",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz des Sempachersees und seiner Ufer",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "711d",
-   "path": "711d",
+   "path": "srl/7/711d",
    "id": "G G 2013 178",
    "eli": null,
    "title": "Verordnung zum Schutz des Rotsees und seiner Ufer",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "711e",
-   "path": "711e",
+   "path": "srl/7/711e",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze des Soppensees und seiner Umgebung",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "711g",
-   "path": "711g",
+   "path": "srl/7/711g",
    "id": "G G 2009 235",
    "eli": null,
    "title": "Verordnung zum Schutz des Tuetensees und seiner Umgebung",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "712",
-   "path": "712",
+   "path": "srl/7/712",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "712a",
-   "path": "712a",
+   "path": "srl/7/712a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "712b",
-   "path": "712b",
+   "path": "srl/7/712b",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "712c",
-   "path": "712c",
+   "path": "srl/7/712c",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz der Moore",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "712d",
-   "path": "712d",
+   "path": "srl/7/712d",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "713",
-   "path": "713",
+   "path": "srl/7/713",
    "id": "G G 2011 81",
    "eli": null,
    "title": "Verordnung zum Schutz der Weiherlandschaft Ostergau",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "713a",
-   "path": "713a",
+   "path": "srl/7/713a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "713b",
-   "path": "713b",
+   "path": "srl/7/713b",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "713c",
-   "path": "713c",
+   "path": "srl/7/713c",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze der Schrattenflue",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "714a",
-   "path": "714a",
+   "path": "srl/7/714a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "714b",
-   "path": "714b",
+   "path": "srl/7/714b",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze des Wauwilermooses",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "714c",
-   "path": "714c",
+   "path": "srl/7/714c",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "715",
-   "path": "715",
+   "path": "srl/7/715",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Pflanzenschutz",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "715c",
-   "path": "715c",
+   "path": "srl/7/715c",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz der Pilze",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "716",
-   "path": "716",
+   "path": "srl/7/716",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Pflanzenschutz im Pilatusgebiet",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "716a",
-   "path": "716a",
+   "path": "srl/7/716a",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Pflanzenschutz im Rigigebiet",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "717",
-   "path": "717",
+   "path": "srl/7/717",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "721-fiv",
-   "path": "721-fiv",
+   "path": "srl/7/721-fiv",
    "id": null,
    "eli": null,
    "title": "Fischereiverordnung",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "725a-kantonale-jagdverordnung-kjsv",
-   "path": "725a-kantonale-jagdverordnung-kjsv",
+   "path": "srl/7/725a-kantonale-jagdverordnung-kjsv",
    "id": null,
    "eli": null,
    "title": "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "726",
-   "path": "726",
+   "path": "srl/7/726",
    "id": null,
    "eli": null,
    "title": "Reglement über die Jagdprüfung",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "727",
-   "path": "727",
+   "path": "srl/7/727",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Abschätzung von Wildschaden",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "728",
-   "path": "728",
+   "path": "srl/7/728",
    "id": null,
    "eli": null,
    "title": "Kantonale Tierschutzverordnung",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "732-perimeterverordnung-pv",
-   "path": "732-perimeterverordnung-pv",
+   "path": "srl/7/732-perimeterverordnung-pv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Grundeigentümer-Beiträge an öffentliche Werke",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "734-vivob",
-   "path": "734-vivob",
+   "path": "srl/7/734-vivob",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "736b",
-   "path": "736b",
+   "path": "srl/7/736b",
    "id": "G 2026-034",
    "eli": null,
    "title": "Verordnung zur Einführung des am 29. September 2023 geänderten Bundesgesetzes über die Raumplanung",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "739",
-   "path": "739",
+   "path": "srl/7/739",
    "id": null,
    "eli": null,
    "title": "Reklameverordnung",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "740a",
-   "path": "740a",
+   "path": "srl/7/740a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über den Feuerschutz",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "750a-gvv",
-   "path": "750a-gvv",
+   "path": "srl/7/750a-gvv",
    "id": null,
    "eli": null,
    "title": "Gebäudeversicherungsverordnung",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "750b",
-   "path": "750b",
+   "path": "srl/7/750b",
    "id": "G G 1978 214",
    "eli": null,
    "title": "Verordnung über die Versicherung von Erdbebenschäden",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "756-strv",
-   "path": "756-strv",
+   "path": "srl/7/756-strv",
    "id": null,
    "eli": null,
    "title": "Strassenverordnung",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "758b-wegv",
-   "path": "758b-wegv",
+   "path": "srl/7/758b-wegv",
    "id": null,
    "eli": null,
    "title": "Wegverordnung",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "760a-wbv",
-   "path": "760a-wbv",
+   "path": "srl/7/760a-wbv",
    "id": null,
    "eli": null,
    "title": "Wasserbauverordnung",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "764-wehrreglement",
-   "path": "764-wehrreglement",
+   "path": "srl/7/764-wehrreglement",
    "id": "G V III 113 | Z III 343",
    "eli": null,
    "title": "Reglement für die Regulierung des Vierwaldstättersees an der Reusswehranlage in Luzern",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "774-kenv",
-   "path": "774-kenv",
+   "path": "srl/7/774-kenv",
    "id": null,
    "eli": null,
    "title": "Kantonale Energieverordnung",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "775a-ovv",
-   "path": "775a-ovv",
+   "path": "srl/7/775a-ovv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den öffentlichen Verkehr",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "775b",
-   "path": "775b",
+   "path": "srl/7/775b",
    "id": "G G 2010 7",
    "eli": null,
    "title": "Reglement für den Verkehrsverbund Luzern",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "777-strassenverkehrsverordnung",
-   "path": "777-strassenverkehrsverordnung",
+   "path": "srl/7/777-strassenverkehrsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "778",
-   "path": "778",
+   "path": "srl/7/778",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Gebührenbezug des Strassenverkehrsamtes",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "787",
-   "path": "787",
+   "path": "srl/7/787",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schifffahrt",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "787a-schiffsmelde-und-reinigungsverordnung-smrv",
-   "path": "787a-schiffsmelde-und-reinigungsverordnung-smrv",
+   "path": "srl/7/787a-schiffsmelde-und-reinigungsverordnung-smrv",
    "id": "G G 2026-013",
    "eli": null,
    "title": "Verordnung über die Schiffsmelde- und -reinigungspflicht",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "788b",
-   "path": "788b",
+   "path": "srl/7/788b",
    "id": "G G 1998 83",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Schiffssteuer",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "798",
-   "path": "798",
+   "path": "srl/7/798",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bezeichnung der zuständigen Behörden beim Vollzug des Bundesgesetzes über die Luftfahrt vom 21. Dezember 1948 und der eidgenössischen Vollziehungsverordnung vom 5. Juni 1950",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "800b",
-   "path": "800b",
+   "path": "srl/8/800b",
    "id": "G G 2011 340",
    "eli": null,
    "title": "Verordnung zum Spitalgesetz",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "801a",
-   "path": "801a",
+   "path": "srl/8/801a",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "803",
-   "path": "803",
+   "path": "srl/8/803",
    "id": null,
    "eli": null,
    "title": "Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "804b-kantonale-sportforderungsverordnung",
-   "path": "804b-kantonale-sportforderungsverordnung",
+   "path": "srl/8/804b-kantonale-sportforderungsverordnung",
    "id": "G G 2014 273",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Förderung von Sport und Bewegung",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "805-mbv",
-   "path": "805-mbv",
+   "path": "srl/8/805-mbv",
    "id": null,
    "eli": null,
    "title": "Medizinalberufeverordnung",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "806-gbv",
-   "path": "806-gbv",
+   "path": "srl/8/806-gbv",
    "id": null,
    "eli": null,
    "title": "Gesundheitsberufeverordnung",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "806a",
-   "path": "806a",
+   "path": "srl/8/806a",
    "id": null,
    "eli": null,
    "title": "Psychotherapeutenverordnung",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "806b-nbtv",
-   "path": "806b-nbtv",
+   "path": "srl/8/806b-nbtv",
    "id": null,
    "eli": null,
    "title": "Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "810a-pflegeausbildungsforderverordnung-fapv",
-   "path": "810a-pflegeausbildungsforderverordnung-fapv",
+   "path": "srl/8/810a-pflegeausbildungsforderverordnung-fapv",
    "id": "G G 2024-027",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "830",
-   "path": "830",
+   "path": "srl/8/830",
    "id": null,
    "eli": null,
    "title": "Heilmittelverordnung",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "833",
-   "path": "833",
+   "path": "srl/8/833",
    "id": "G G 2013 624",
    "eli": null,
    "title": "Kantonale Betäubungsmittelverordnung",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "834",
-   "path": "834",
+   "path": "srl/8/834",
    "id": "G G 2009 125",
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "835-kepv",
-   "path": "835-kepv",
+   "path": "srl/8/835-kepv",
    "id": "G G 1993 269",
    "eli": null,
    "title": "Kantonale Epidemienverordnung",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "837",
-   "path": "837",
+   "path": "srl/8/837",
    "id": "G G 2010 39",
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz zum Schutz vor Passivrauchen",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "838",
-   "path": "838",
+   "path": "srl/8/838",
    "id": "G G 1984 3",
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "840",
-   "path": "840",
+   "path": "srl/8/840",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Bestattungswesen",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "843-klmv",
-   "path": "843-klmv",
+   "path": "srl/8/843-klmv",
    "id": null,
    "eli": null,
    "title": "Kantonale Lebensmittelverordnung",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "844",
-   "path": "844",
+   "path": "srl/8/844",
    "id": null,
    "eli": null,
    "title": "Kantonale Fleischhygieneverordnung",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "844a-ktabpv",
-   "path": "844a-ktabpv",
+   "path": "srl/8/844a-ktabpv",
    "id": "G G 2026-012",
    "eli": null,
    "title": "Kantonale Tabakprodukteverordnung",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "845",
-   "path": "845",
+   "path": "srl/8/845",
    "id": null,
    "eli": null,
    "title": "Kantonale Tierseuchenverordnung",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "849-huv",
-   "path": "849-huv",
+   "path": "srl/8/849-huv",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Halten von Hunden",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "850",
-   "path": "850",
+   "path": "srl/8/850",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "852",
-   "path": "852",
+   "path": "srl/8/852",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über die Heimarbeit",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "853",
-   "path": "853",
+   "path": "srl/8/853",
    "id": "G V XV 435",
    "eli": null,
    "title": "Vollziehungsverordnung zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "857",
-   "path": "857",
+   "path": "srl/8/857",
    "id": "G G 2004 321",
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "857a",
-   "path": "857a",
+   "path": "srl/8/857a",
    "id": "G G 2004 325",
    "eli": null,
    "title": "Geschäftsreglement der tripartiten Arbeitsmarktkommission",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "860",
-   "path": "860",
+   "path": "srl/8/860",
    "id": "G G 1991 344",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "863",
-   "path": "863",
+   "path": "srl/8/863",
    "id": "G K 1988 1752 | G 1988 318",
    "eli": null,
    "title": "Verordnung über die steuerbegünstigten Arbeitsbeschaffungsreserven",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "864",
-   "path": "864",
+   "path": "srl/8/864",
    "id": "G G 2007 295",
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "865a",
-   "path": "865a",
+   "path": "srl/8/865a",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "865b",
-   "path": "865b",
+   "path": "srl/8/865b",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Unfallversicherung",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "865c-kantonale-zulassungsverordnung-vzl",
-   "path": "865c-kantonale-zulassungsverordnung-vzl",
+   "path": "srl/8/865c-kantonale-zulassungsverordnung-vzl",
    "id": "G G 2013 307",
    "eli": null,
    "title": "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "866a-pramienverbilligungsverordnung",
-   "path": "866a-pramienverbilligungsverordnung",
+   "path": "srl/8/866a-pramienverbilligungsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "867a-bpv",
-   "path": "867a-bpv",
+   "path": "srl/8/867a-bpv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Betreuungs- und Pflegegesetz",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "869",
-   "path": "869",
+   "path": "srl/8/869",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Schiedsverfahren nach den Bestimmungen des eidgenössischen Sozialversicherungsrechts",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "880a",
-   "path": "880a",
+   "path": "srl/8/880a",
    "id": "G K 2018 3653 | G 2018-067",
    "eli": null,
    "title": "Verordnung über die Bestellung des Verwaltungsrates des Sozialversicherungszentrums",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "880b",
-   "path": "880b",
+   "path": "srl/8/880b",
    "id": "G G 2018-095",
    "eli": null,
    "title": "Geschäftsreglement des Sozialversicherungszentrums",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "880c",
-   "path": "880c",
+   "path": "srl/8/880c",
    "id": "G G 2018-096",
    "eli": null,
    "title": "Personalreglement des Sozialversicherungszentrums",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "880d",
-   "path": "880d",
+   "path": "srl/8/880d",
    "id": "G G 2019-015",
    "eli": null,
    "title": "Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "880e-personalkommissionsreglement",
-   "path": "880e-personalkommissionsreglement",
+   "path": "srl/8/880e-personalkommissionsreglement",
    "id": "G G 2020-003",
    "eli": null,
    "title": "Reglement über die paritätische Personalkommission des Sozialversicherungszentrums WAS",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "880f-anlagereglement-ak",
-   "path": "880f-anlagereglement-ak",
+   "path": "srl/8/880f-anlagereglement-ak",
    "id": "G G 2020-004",
    "eli": null,
    "title": "Reglement über die Anlagen von finanziellen Mitteln der Ausgleichskasse Luzern",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "880g-anlagereglement-fak",
-   "path": "880g-anlagereglement-fak",
+   "path": "srl/8/880g-anlagereglement-fak",
    "id": "G G 2020-005",
    "eli": null,
    "title": "Reglement über die Anlagen von finanziellen Mitteln der Familienausgleichskasse Luzern",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "880h-organisationsreglement-alk",
-   "path": "880h-organisationsreglement-alk",
+   "path": "srl/8/880h-organisationsreglement-alk",
    "id": "G G 2022-048",
    "eli": null,
    "title": "Reglement über die Organisation der Arbeitslosenkasse des Kantons Luzern",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "881a",
-   "path": "881a",
+   "path": "srl/8/881a",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ergänzungsleistungen zur AHV/IV",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "881b",
-   "path": "881b",
+   "path": "srl/8/881b",
    "id": "G G 2010 331",
    "eli": null,
    "title": "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "885a-kantonale-familienzulagenverordnung-fzv",
-   "path": "885a-kantonale-familienzulagenverordnung-fzv",
+   "path": "srl/8/885a-kantonale-familienzulagenverordnung-fzv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Kantonalen Familienzulagengesetz",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "886",
-   "path": "886",
+   "path": "srl/8/886",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Bundesgesetz über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "887a-kinderbetreuungsverordnung-kibev",
-   "path": "887a-kinderbetreuungsverordnung-kibev",
+   "path": "srl/8/887a-kinderbetreuungsverordnung-kibev",
    "id": "G G 2025-096",
    "eli": null,
    "title": "Verordnung zum Gesetz über die familienergänzende Kinderbetreuung",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "890a",
-   "path": "890a",
+   "path": "srl/8/890a",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "890b",
-   "path": "890b",
+   "path": "srl/8/890b",
    "id": "G G 2002 512",
    "eli": null,
    "title": "Geschäftsreglement der tripartiten Kommission",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "892a-shv",
-   "path": "892a-shv",
+   "path": "srl/8/892a-shv",
    "id": "G G 2015 273",
    "eli": null,
    "title": "Sozialhilfeverordnung",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "892b-kasylv",
-   "path": "892b-kasylv",
+   "path": "srl/8/892b-kasylv",
    "id": "G G 2015 285",
    "eli": null,
    "title": "Kantonale Asylverordnung",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "893",
-   "path": "893",
+   "path": "srl/8/893",
    "id": "G G 1996 223",
    "eli": null,
    "title": "Reglement über den Unterstützungsfonds für Lungen- und Aidskranke",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "893d",
-   "path": "893d",
+   "path": "srl/8/893d",
    "id": "G G 2009 453",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Opferhilfegesetz des Bundes",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "894b-sev",
-   "path": "894b-sev",
+   "path": "srl/8/894b-sev",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über soziale Einrichtungen",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "897a-verordnung-i-zum-gesetz-uber-wohnbau-und-eigentumsforderung",
-   "path": "897a-verordnung-i-zum-gesetz-uber-wohnbau-und-eigentumsforderung",
+   "path": "srl/8/897a-verordnung-i-zum-gesetz-uber-wohnbau-und-eigentumsforderung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "897b-vwbv",
-   "path": "897b-vwbv",
+   "path": "srl/8/897b-vwbv",
    "id": "G G 2007 432",
    "eli": null,
    "title": "Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "897c-verordnung-iii-zum-gesetz-uber-wohnbau-und-eigentumsforderung",
-   "path": "897c-verordnung-iii-zum-gesetz-uber-wohnbau-und-eigentumsforderung",
+   "path": "srl/8/897c-verordnung-iii-zum-gesetz-uber-wohnbau-und-eigentumsforderung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Förderung des Erwerbs und der Erschliessung von Land für den Wohnungsbau",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "897d",
-   "path": "897d",
+   "path": "srl/8/897d",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "897f-allgemeiner-wohnungsbau-und-bau-von-alterswohnungen",
-   "path": "897f-allgemeiner-wohnungsbau-und-bau-von-alterswohnungen",
+   "path": "srl/8/897f-allgemeiner-wohnungsbau-und-bau-von-alterswohnungen",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Dekret über die zusätzliche Förderung des Wohnungsbaues",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "897h",
-   "path": "897h",
+   "path": "srl/8/897h",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des Wohnungsbaues",
@@ -9410,7 +9410,7 @@
   },
   {
    "slug": "897k",
-   "path": "897k",
+   "path": "srl/8/897k",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des Wohnungsbaues",
@@ -9431,7 +9431,7 @@
   },
   {
    "slug": "900a-starev",
-   "path": "900a-starev",
+   "path": "srl/9/900a-starev",
    "id": "G G 2009 384",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Standortförderung und die Regionalpolitik",
@@ -9452,7 +9452,7 @@
   },
   {
    "slug": "900b-kantonale-hartefallverordnung-covid-19",
-   "path": "900b-kantonale-hartefallverordnung-covid-19",
+   "path": "srl/9/900b-kantonale-hartefallverordnung-covid-19",
    "id": "G G 2020-097",
    "eli": null,
    "title": "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie",
@@ -9473,7 +9473,7 @@
   },
   {
    "slug": "903-klwv",
-   "path": "903-klwv",
+   "path": "srl/9/903-klwv",
    "id": null,
    "eli": null,
    "title": "Kantonale Landwirtschaftsverordnung",
@@ -9494,7 +9494,7 @@
   },
   {
    "slug": "903a",
-   "path": "903a",
+   "path": "srl/9/903a",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren für Beratungen und Weiterbildungskurse in der Landwirtschaft",
@@ -9515,7 +9515,7 @@
   },
   {
    "slug": "903b",
-   "path": "903b",
+   "path": "srl/9/903b",
    "id": null,
    "eli": null,
    "title": "Reglement über die milchwirtschaftlichen Fachschulen",
@@ -9536,7 +9536,7 @@
   },
   {
    "slug": "916",
-   "path": "916",
+   "path": "srl/9/916",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Gebirgshilfefonds für Strukturverbesserungen",
@@ -9557,7 +9557,7 @@
   },
   {
    "slug": "917",
-   "path": "917",
+   "path": "srl/9/917",
    "id": null,
    "eli": null,
    "title": "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine",
@@ -9578,7 +9578,7 @@
   },
   {
    "slug": "938a",
-   "path": "938a",
+   "path": "srl/9/938a",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über die Viehversicherung",
@@ -9599,7 +9599,7 @@
   },
   {
    "slug": "946-kwav",
-   "path": "946-kwav",
+   "path": "srl/9/946-kwav",
    "id": null,
    "eli": null,
    "title": "Kantonale Waldverordnung",
@@ -9620,7 +9620,7 @@
   },
   {
    "slug": "950",
-   "path": "950",
+   "path": "srl/9/950",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über das Messwesen",
@@ -9641,7 +9641,7 @@
   },
   {
    "slug": "956-gpv",
-   "path": "956-gpv",
+   "path": "srl/9/956-gpv",
    "id": null,
    "eli": null,
    "title": "Gewerbepolizeiverordnung",
@@ -9662,7 +9662,7 @@
   },
   {
    "slug": "958a-sammelverordnung",
-   "path": "958a-sammelverordnung",
+   "path": "srl/9/958a-sammelverordnung",
    "id": "G G 1981 37",
    "eli": null,
    "title": "Verordnung über das Sammeln von Gaben und den Verkauf von Abzeichen",
@@ -9683,7 +9683,7 @@
   },
   {
    "slug": "976-wavo",
-   "path": "976-wavo",
+   "path": "srl/9/976-wavo",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition",
@@ -9704,7 +9704,7 @@
   },
   {
    "slug": "977",
-   "path": "977",
+   "path": "srl/9/977",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur eidgenössischen Sprengstoffgesetzgebung",
@@ -9725,7 +9725,7 @@
   },
   {
    "slug": "981-gastgewerbeverordnung-gav",
-   "path": "981-gastgewerbeverordnung-gav",
+   "path": "srl/9/981-gastgewerbeverordnung-gav",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht",
@@ -9746,7 +9746,7 @@
   },
   {
    "slug": "993-kgsv",
-   "path": "993-kgsv",
+   "path": "srl/9/993-kgsv",
    "id": null,
    "eli": null,
    "title": "Kantonale Geldspielverordnung",
@@ -9767,7 +9767,7 @@
   },
   {
    "slug": "994-lotteriegelderverordnung",
-   "path": "994-lotteriegelderverordnung",
+   "path": "srl/9/994-lotteriegelderverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Verwendung der Reingewinne von Lotterien, Sportwetten und Geschicklichkeitsspielen",
@@ -9788,7 +9788,7 @@
   },
   {
    "slug": "11",
-   "path": "11",
+   "path": "srl/1/11",
    "id": "G K 2014 2578 | G 2014 349",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise",
@@ -9809,7 +9809,7 @@
   },
   {
    "slug": "31-gokr",
-   "path": "31-gokr",
+   "path": "srl/3/31-gokr",
    "id": "G K 2015 830 | G 2015 134",
    "eli": null,
    "title": "Geschäftsordnung des Kantonsrates",
@@ -9830,7 +9830,7 @@
   },
   {
    "slug": "35-gorr",
-   "path": "35-gorr",
+   "path": "srl/3/35-gorr",
    "id": "G G 2014 333",
    "eli": null,
    "title": "Geschäftsordnung des Regierungsrates",
@@ -9851,7 +9851,7 @@
   },
   {
    "slug": "70",
-   "path": "70",
+   "path": "srl/7/70",
    "id": "G K 2009 1475 | G 2009 175",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates",
@@ -9872,7 +9872,7 @@
   },
   {
    "slug": "72-bom",
-   "path": "72-bom",
+   "path": "srl/7/72-bom",
    "id": null,
    "eli": null,
    "title": "Besoldungsordnung für die Magistratspersonen und den Staatsschreiber oder die Staatsschreiberin",
@@ -9893,7 +9893,7 @@
   },
   {
    "slug": "73-bo",
-   "path": "73-bo",
+   "path": "srl/7/73-bo",
    "id": "G K 2011 2462 | G 2011 284",
    "eli": null,
    "title": "Besoldungsordnung für das Staatspersonal",
@@ -9914,7 +9914,7 @@
   },
   {
    "slug": "74-bol",
-   "path": "74-bol",
+   "path": "srl/7/74-bol",
    "id": null,
    "eli": null,
    "title": "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste",
@@ -9935,7 +9935,7 @@
   },
   {
    "slug": "102",
-   "path": "102",
+   "path": "srl/1/102",
    "id": "G G 1984 184",
    "eli": null,
    "title": "Beschluss über die Entschädigung der Leiter der Gemeindestellen für die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -9956,7 +9956,7 @@
   },
   {
    "slug": "103",
-   "path": "103",
+   "path": "srl/1/103",
    "id": "G V XVII 809",
    "eli": null,
    "title": "Beschluss über die Entschädigung der Gemeindestellen für die Krankenversicherung",
@@ -9977,7 +9977,7 @@
   },
   {
    "slug": "130-magistratenpensionsordnung",
-   "path": "130-magistratenpensionsordnung",
+   "path": "srl/1/130-magistratenpensionsordnung",
    "id": null,
    "eli": null,
    "title": "Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers",
@@ -9998,7 +9998,7 @@
   },
   {
    "slug": "172",
-   "path": "172",
+   "path": "srl/1/172",
    "id": "G G 2016-63",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Baldegg in eine öffentlich-rechtliche Genossenschaft",
@@ -10019,7 +10019,7 @@
   },
   {
    "slug": "172a",
-   "path": "172a",
+   "path": "srl/1/172a",
    "id": "G G 2016-64",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Dagmersellen in eine öffentlich-rechtliche Genossenschaft",
@@ -10040,7 +10040,7 @@
   },
   {
    "slug": "172b",
-   "path": "172b",
+   "path": "srl/1/172b",
    "id": "G G 2016-65",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Dorf Zell in eine öffentlich-rechtliche Genossenschaft",
@@ -10061,7 +10061,7 @@
   },
   {
    "slug": "172c",
-   "path": "172c",
+   "path": "srl/1/172c",
    "id": "G G 2016-66",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Günikon in eine öffentlich-rechtliche Genossenschaft",
@@ -10082,7 +10082,7 @@
   },
   {
    "slug": "172d",
-   "path": "172d",
+   "path": "srl/1/172d",
    "id": "G G 2016 67",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Sigigen in eine öffentlich-rechtliche Genossenschaft",
@@ -10103,7 +10103,7 @@
   },
   {
    "slug": "172e",
-   "path": "172e",
+   "path": "srl/1/172e",
    "id": "G K 2017 1458 | G 2017-057",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Oberebersol in eine öffentlich-rechtliche Genossenschaft",
@@ -10124,7 +10124,7 @@
   },
   {
    "slug": "172f",
-   "path": "172f",
+   "path": "srl/1/172f",
    "id": "G G 2018-012",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Mettmenschongau in eine öffentlich-rechtliche Genossenschaft",
@@ -10145,7 +10145,7 @@
   },
   {
    "slug": "172g",
-   "path": "172g",
+   "path": "srl/1/172g",
    "id": "G G 2018-013",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der 18er Realkorporation Wolhusen-Markt in eine öffentlich-rechtliche Genossenschaft",
@@ -10166,7 +10166,7 @@
   },
   {
    "slug": "172h",
-   "path": "172h",
+   "path": "srl/1/172h",
    "id": "G G 2018-034",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Ostergau in eine öffentlich-rechtliche Genossenschaft",
@@ -10187,7 +10187,7 @@
   },
   {
    "slug": "172i",
-   "path": "172i",
+   "path": "srl/1/172i",
    "id": "G G 2019-025",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Fischbach in eine öffentlich-rechtliche Genossenschaft",
@@ -10208,7 +10208,7 @@
   },
   {
    "slug": "172j",
-   "path": "172j",
+   "path": "srl/1/172j",
    "id": "G G 2020-052",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Personalkorporation Winikon in eine öffentlich-rechtliche Genossenschaft",
@@ -10229,7 +10229,7 @@
   },
   {
    "slug": "172k",
-   "path": "172k",
+   "path": "srl/1/172k",
    "id": "G G 2020-053",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Personalkorporation Etzelwil-Schlierbach-Wetzwil in eine öffentlich-rechtliche Genossenschaft",
@@ -10250,7 +10250,7 @@
   },
   {
    "slug": "172l",
-   "path": "172l",
+   "path": "srl/1/172l",
    "id": "G G 2020-054",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Personalkorporation Schachen in eine öffentlich-rechtliche Genossenschaft",
@@ -10271,7 +10271,7 @@
   },
   {
    "slug": "172m",
-   "path": "172m",
+   "path": "srl/1/172m",
    "id": "G G 2020-055",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Mehlsecken in eine öffentlich-rechtliche Genossenschaft",
@@ -10292,7 +10292,7 @@
   },
   {
    "slug": "172n",
-   "path": "172n",
+   "path": "srl/1/172n",
    "id": "G G 2022-074",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Retschwil in eine öffentlich-rechtliche Genossenschaft",
@@ -10313,7 +10313,7 @@
   },
   {
    "slug": "172o",
-   "path": "172o",
+   "path": "srl/1/172o",
    "id": "G G 2022-075",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Niederschongau in eine öffentlich-rechtliche Genossenschaft",
@@ -10334,7 +10334,7 @@
   },
   {
    "slug": "172p",
-   "path": "172p",
+   "path": "srl/1/172p",
    "id": "G G 2022-076",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Personalkorporation Greppen in eine öffentlich-rechtliche Genossenschaft",
@@ -10355,7 +10355,7 @@
   },
   {
    "slug": "172q",
-   "path": "172q",
+   "path": "srl/1/172q",
    "id": "G G 2022-077",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Geuensee in eine öffentlich-rechtliche Genossenschaft",
@@ -10376,7 +10376,7 @@
   },
   {
    "slug": "172r",
-   "path": "172r",
+   "path": "srl/1/172r",
    "id": "G G 2022-078",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Grossdietwil in eine öffentlich-rechtliche Genossenschaft",
@@ -10397,7 +10397,7 @@
   },
   {
    "slug": "172s",
-   "path": "172s",
+   "path": "srl/1/172s",
    "id": "G G 2023-095",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Lieli in eine öffentlich-rechtliche Genossenschaft",
@@ -10418,7 +10418,7 @@
   },
   {
    "slug": "172t",
-   "path": "172t",
+   "path": "srl/1/172t",
    "id": "G G 2023-096",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Personalkorporation Udligenswil in eine öffentlich-rechtliche Genossenschaft",
@@ -10439,7 +10439,7 @@
   },
   {
    "slug": "172u",
-   "path": "172u",
+   "path": "srl/1/172u",
    "id": "G G 2024-104",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Briseck in eine öffentlich-rechtliche Genossenschaft",
@@ -10460,7 +10460,7 @@
   },
   {
    "slug": "172v",
-   "path": "172v",
+   "path": "srl/1/172v",
    "id": "G G 2024-105",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Menznau in eine öffentlich-rechtliche Genossenschaft",
@@ -10481,7 +10481,7 @@
   },
   {
    "slug": "173",
-   "path": "173",
+   "path": "srl/1/173",
    "id": "G G 2016-68",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der Aufhebung der Realkorporation Hüswil",
@@ -10502,7 +10502,7 @@
   },
   {
    "slug": "189",
-   "path": "189",
+   "path": "srl/1/189",
    "id": "G G XVII 532",
    "eli": null,
    "title": "Dekret über die Genehmigung der Verfassung der römisch-katholischen Landeskirche des Kantons Luzern",
@@ -10523,7 +10523,7 @@
   },
   {
    "slug": "190",
-   "path": "190",
+   "path": "srl/1/190",
    "id": "G G 2016 253",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung der neuen Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Luzern",
@@ -10544,7 +10544,7 @@
   },
   {
    "slug": "195",
-   "path": "195",
+   "path": "srl/1/195",
    "id": "G G XIV 359",
    "eli": null,
    "title": "Dekret über die Genehmigung der Organisation der christkatholischen Kirchgemeinde Luzern vom 15. März 1953",
@@ -10565,7 +10565,7 @@
   },
   {
    "slug": "195a",
-   "path": "195a",
+   "path": "srl/1/195a",
    "id": "G G XVIII 88",
    "eli": null,
    "title": "Dekret über die Genehmigung der Abänderung der Gemeindeordnung der christkatholischen Kirchgemeinde Luzern",
@@ -10586,7 +10586,7 @@
   },
   {
    "slug": "202a",
-   "path": "202a",
+   "path": "srl/2/202a",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen der ZBSA betreffend die Aufsicht über die Stiftungen",
@@ -10607,7 +10607,7 @@
   },
   {
    "slug": "219",
-   "path": "219",
+   "path": "srl/2/219",
    "id": "G G 2012 223",
    "eli": null,
    "title": "Beschluss über die Bezeichnung der Fremdenverkehrsorte im Sinn des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -10628,7 +10628,7 @@
   },
   {
    "slug": "224",
-   "path": "224",
+   "path": "srl/2/224",
    "id": "G K 2014 3131 | G 2015 12",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Grundbuchkreise",
@@ -10649,7 +10649,7 @@
   },
   {
    "slug": "261",
-   "path": "261",
+   "path": "srl/2/261",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke",
@@ -10670,7 +10670,7 @@
   },
   {
    "slug": "263-gokg",
-   "path": "263-gokg",
+   "path": "srl/2/263-gokg",
    "id": "G G 2013 101",
    "eli": null,
    "title": "Geschäftsordnung für das Kantonsgericht des Kantons Luzern",
@@ -10691,7 +10691,7 @@
   },
   {
    "slug": "267",
-   "path": "267",
+   "path": "srl/2/267",
    "id": "G K 2012 1529 | G 2012 203",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes",
@@ -10712,7 +10712,7 @@
   },
   {
    "slug": "276",
-   "path": "276",
+   "path": "srl/2/276",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte",
@@ -10733,7 +10733,7 @@
   },
   {
    "slug": "291",
-   "path": "291",
+   "path": "srl/2/291",
    "id": null,
    "eli": null,
    "title": "Vollziehungs-Beschluss zu den Artikeln 29, 36 und 37 des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934",
@@ -10754,7 +10754,7 @@
   },
   {
    "slug": "292a",
-   "path": "292a",
+   "path": "srl/2/292a",
    "id": "G G 2005 222",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Beromünster und Gunzwil-Neudorf-Pfeffikon-Rickenbach zu einem Betreibungskreis",
@@ -10775,7 +10775,7 @@
   },
   {
    "slug": "292c",
-   "path": "292c",
+   "path": "srl/2/292c",
    "id": "G K 2003 1287 | G 2003 141",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Neuenkirch, Sempach, Eich und Hildisrieden zu einem Betreibungskreis",
@@ -10796,7 +10796,7 @@
   },
   {
    "slug": "293a",
-   "path": "293a",
+   "path": "srl/2/293a",
    "id": "G G 2016 111",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Geuensee, Oberkirch und Schenkon zu einem Betreibungskreis",
@@ -10817,7 +10817,7 @@
   },
   {
    "slug": "293b",
-   "path": "293b",
+   "path": "srl/2/293b",
    "id": "G G 2016-37",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Schlierbach und Büron-Buttisholz-Grosswangen-Knutwil-Mauensee-Nottwil-Sursee-Triengen zu einem Betreibungskreis",
@@ -10838,7 +10838,7 @@
   },
   {
    "slug": "294",
-   "path": "294",
+   "path": "srl/2/294",
    "id": "G G 2015 110",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Vitznau und Weggis-Greppen zu einem Betreibungskreis",
@@ -10859,7 +10859,7 @@
   },
   {
    "slug": "296",
-   "path": "296",
+   "path": "srl/2/296",
    "id": "G K 1992 2370 | G 1992 326",
    "eli": null,
    "title": "Grossratsbeschluss über die Vereinigung der Betreibungskreise Adligenswil und Ebikon/Dierikon zu einem Betreibungskreis",
@@ -10880,7 +10880,7 @@
   },
   {
    "slug": "296a",
-   "path": "296a",
+   "path": "srl/2/296a",
    "id": "G K 1997 216 | G 1998 333",
    "eli": null,
    "title": "Beschluss über die Vereinigung der Betreibungskreise Pfaffnau und Roggliswil zu einem Betreibungskreis",
@@ -10901,7 +10901,7 @@
   },
   {
    "slug": "296e",
-   "path": "296e",
+   "path": "srl/2/296e",
    "id": "G G 2019-073",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Ballwil und Buchrain-Inwil zu einem Betreibungskreis",
@@ -10922,7 +10922,7 @@
   },
   {
    "slug": "297",
-   "path": "297",
+   "path": "srl/2/297",
    "id": "G K 1997 1152 | G 1997 138",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Gisikon-Honau-Root und Udligenswil-Meierskappel zu einem Betreibungskreis",
@@ -10943,7 +10943,7 @@
   },
   {
    "slug": "297a",
-   "path": "297a",
+   "path": "srl/2/297a",
    "id": "G G 2008 221",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau",
@@ -10964,7 +10964,7 @@
   },
   {
    "slug": "297e",
-   "path": "297e",
+   "path": "srl/2/297e",
    "id": "G G 2024-049",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Aesch-Ermensee-Schongau und Hitzkirch zu einem Betreibungskreis",
@@ -10985,7 +10985,7 @@
   },
   {
    "slug": "298e",
-   "path": "298e",
+   "path": "srl/2/298e",
    "id": "G G 2016-33",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Alberswil-Ettiswil, Altbüron-Fischbach-Grossdietwil, Gettnau-Hergiswil-Luthern-Willisau, Ufhusen und Zell zu einem Betreibungskreis",
@@ -11006,7 +11006,7 @@
   },
   {
    "slug": "299",
-   "path": "299",
+   "path": "srl/2/299",
    "id": "G G 2020-078",
    "eli": null,
    "title": "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Romoos und Schüpfheim zu einem Betreibungskreis",
@@ -11027,7 +11027,7 @@
   },
   {
    "slug": "516-ph-statut",
-   "path": "516-ph-statut",
+   "path": "srl/5/516-ph-statut",
    "id": "G G 2013 443",
    "eli": null,
    "title": "Statut der Pädagogischen Hochschule Luzern",
@@ -11048,7 +11048,7 @@
   },
   {
    "slug": "520a-zfhvo",
-   "path": "520a-zfhvo",
+   "path": "srl/5/520a-zfhvo",
    "id": null,
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Verordnung",
@@ -11069,7 +11069,7 @@
   },
   {
    "slug": "520b-fhz-statut",
-   "path": "520b-fhz-statut",
+   "path": "srl/5/520b-fhz-statut",
    "id": "G G 2021-070",
    "eli": null,
    "title": "Statut der Hochschule Luzern, FH Zentralschweiz",
@@ -11090,7 +11090,7 @@
   },
   {
    "slug": "521",
-   "path": "521",
+   "path": "srl/5/521",
    "id": null,
    "eli": null,
    "title": "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz",
@@ -11111,7 +11111,7 @@
   },
   {
    "slug": "522",
-   "path": "522",
+   "path": "srl/5/522",
    "id": null,
    "eli": null,
    "title": "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz",
@@ -11132,7 +11132,7 @@
   },
   {
    "slug": "539c-universitatsstatut",
-   "path": "539c-universitatsstatut",
+   "path": "srl/5/539c-universitatsstatut",
    "id": null,
    "eli": null,
    "title": "Statut der Universität Luzern",
@@ -11153,7 +11153,7 @@
   },
   {
    "slug": "539f",
-   "path": "539f",
+   "path": "srl/5/539f",
    "id": null,
    "eli": null,
    "title": "Habilitationsordnung der Universität Luzern",
@@ -11174,7 +11174,7 @@
   },
   {
    "slug": "540b",
-   "path": "540b",
+   "path": "srl/5/540b",
    "id": "G G 2011 194",
    "eli": null,
    "title": "Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern",
@@ -11195,7 +11195,7 @@
   },
   {
    "slug": "541a",
-   "path": "541a",
+   "path": "srl/5/541a",
    "id": "G G 2013 233",
    "eli": null,
    "title": "Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern",
@@ -11216,7 +11216,7 @@
   },
   {
    "slug": "541d",
-   "path": "541d",
+   "path": "srl/5/541d",
    "id": null,
    "eli": null,
    "title": "Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern",
@@ -11237,7 +11237,7 @@
   },
   {
    "slug": "541o",
-   "path": "541o",
+   "path": "srl/5/541o",
    "id": "G G 2018-047",
    "eli": null,
    "title": "Promotionsordnung der Theologischen Fakultät der Universität Luzern für ein Doktorat der Philosophie (Dr. phil.) in theologischen Studien",
@@ -11258,7 +11258,7 @@
   },
   {
    "slug": "542a",
-   "path": "542a",
+   "path": "srl/5/542a",
    "id": null,
    "eli": null,
    "title": "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern",
@@ -11279,7 +11279,7 @@
   },
   {
    "slug": "542c",
-   "path": "542c",
+   "path": "srl/5/542c",
    "id": null,
    "eli": null,
    "title": "Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne",
@@ -11300,7 +11300,7 @@
   },
   {
    "slug": "542h",
-   "path": "542h",
+   "path": "srl/5/542h",
    "id": "G G 2009 229",
    "eli": null,
    "title": "Studien- und Prüfungsordnung für den Joint-Degree-Masterstudiengang Religion – Wirtschaft – Politik",
@@ -11321,7 +11321,7 @@
   },
   {
    "slug": "542k",
-   "path": "542k",
+   "path": "srl/5/542k",
    "id": null,
    "eli": null,
    "title": "Studien- und Prüfungsordnung für den «Zweisprachigen Master of Arts in Geschichte der Universitäten Luzern und Neuchâtel»",
@@ -11342,7 +11342,7 @@
   },
   {
    "slug": "542p",
-   "path": "542p",
+   "path": "srl/5/542p",
    "id": "G G 2018-048",
    "eli": null,
    "title": "Studien- und Prüfungsordnung für den Dual-Degree-Masterstudiengang «Master of Arts in Politikwissenschaft»",
@@ -11363,7 +11363,7 @@
   },
   {
    "slug": "543",
-   "path": "543",
+   "path": "srl/5/543",
    "id": "G G XVIII 353",
    "eli": null,
    "title": "Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern",
@@ -11384,7 +11384,7 @@
   },
   {
    "slug": "543a-interkantonale-universitatsvereinbarung-iuv",
-   "path": "543a-interkantonale-universitatsvereinbarung-iuv",
+   "path": "srl/5/543a-interkantonale-universitatsvereinbarung-iuv",
    "id": "G G 2021-072",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -11405,7 +11405,7 @@
   },
   {
    "slug": "545a",
-   "path": "545a",
+   "path": "srl/5/545a",
    "id": "G G 2016 150",
    "eli": null,
    "title": "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern",
@@ -11426,7 +11426,7 @@
   },
   {
    "slug": "545b",
-   "path": "545b",
+   "path": "srl/5/545b",
    "id": "G G 2016-47",
    "eli": null,
    "title": "Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern",
@@ -11447,7 +11447,7 @@
   },
   {
    "slug": "546b",
-   "path": "546b",
+   "path": "srl/5/546b",
    "id": "G G 2019-032",
    "eli": null,
    "title": "Studien- und Prüfungsordnung für die Bachelor- und Masterstudiengänge in Gesundheitswissenschaften an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern",
@@ -11468,7 +11468,7 @@
   },
   {
    "slug": "546c",
-   "path": "546c",
+   "path": "srl/5/546c",
    "id": "G G 2019-077",
    "eli": null,
    "title": "Studien- und Prüfungsordnung für den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich",
@@ -11489,7 +11489,7 @@
   },
   {
    "slug": "546f",
-   "path": "546f",
+   "path": "srl/5/546f",
    "id": "G G 2020-066",
    "eli": null,
    "title": "Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Gesundheitswissenschaften (Dr. sc.)",
@@ -11510,7 +11510,7 @@
   },
   {
    "slug": "546g",
-   "path": "546g",
+   "path": "srl/5/546g",
    "id": "G G 2022-008",
    "eli": null,
    "title": "Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.)",
@@ -11531,7 +11531,7 @@
   },
   {
    "slug": "547a",
-   "path": "547a",
+   "path": "srl/5/547a",
    "id": "G G 2023-071",
    "eli": null,
    "title": "Studien- und Prüfungsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern",
@@ -11552,7 +11552,7 @@
   },
   {
    "slug": "547b",
-   "path": "547b",
+   "path": "srl/5/547b",
    "id": "G G 2024-012",
    "eli": null,
    "title": "Promotionsordnung der Fakultät für Verhaltenswissenschaften und Psychologie der Universität Luzern",
@@ -11573,7 +11573,7 @@
   },
   {
    "slug": "671",
-   "path": "671",
+   "path": "srl/6/671",
    "id": "G G 2013 591",
    "eli": null,
    "title": "Beschluss über die Zuständigkeiten nach dem Gesetz über die Gewinnung von Bodenschätzen und die Nutzung des Untergrunds",
@@ -11594,7 +11594,7 @@
   },
   {
    "slug": "681",
-   "path": "681",
+   "path": "srl/6/681",
    "id": null,
    "eli": null,
    "title": "Gebührentarif und Kostenverordnung für die Staatsverwaltung",
@@ -11615,7 +11615,7 @@
   },
   {
    "slug": "710-nlv",
-   "path": "710-nlv",
+   "path": "srl/7/710-nlv",
    "id": null,
    "eli": null,
    "title": "Natur- und Landschaftsschutzverordnung",
@@ -11636,7 +11636,7 @@
   },
   {
    "slug": "722a",
-   "path": "722a",
+   "path": "srl/7/722a",
    "id": "G G 2021-090",
    "eli": null,
    "title": "Übereinkunft über den Fischfang im Hallwilersee",
@@ -11657,7 +11657,7 @@
   },
   {
    "slug": "723a",
-   "path": "723a",
+   "path": "srl/7/723a",
    "id": "G G XVII 527",
    "eli": null,
    "title": "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee",
@@ -11678,7 +11678,7 @@
   },
   {
    "slug": "724b",
-   "path": "724b",
+   "path": "srl/7/724b",
    "id": "G RRB Nr. 2039-1979",
    "eli": null,
    "title": "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee",
@@ -11699,7 +11699,7 @@
   },
   {
    "slug": "731",
-   "path": "731",
+   "path": "srl/7/731",
    "id": "G G 2015 188",
    "eli": null,
    "title": "Beschluss über die Zuständigkeit für Entschädigungen aus vorbereitenden Enteignungshandlungen",
@@ -11720,7 +11720,7 @@
   },
   {
    "slug": "733b-ivob",
-   "path": "733b-ivob",
+   "path": "srl/7/733b-ivob",
    "id": "G G 2022-069",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -11741,7 +11741,7 @@
   },
   {
    "slug": "733c-egivob",
-   "path": "733c-egivob",
+   "path": "srl/7/733c-egivob",
    "id": "G G 2022-070",
    "eli": null,
    "title": "Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -11762,7 +11762,7 @@
   },
   {
    "slug": "736-pbv",
-   "path": "736-pbv",
+   "path": "srl/7/736-pbv",
    "id": "G G 2013 523",
    "eli": null,
    "title": "Planungs- und Bauverordnung",
@@ -11783,7 +11783,7 @@
   },
   {
    "slug": "736a",
-   "path": "736a",
+   "path": "srl/7/736a",
    "id": "G K 2017 1947 | G 2017-084",
    "eli": null,
    "title": "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht",
@@ -11804,7 +11804,7 @@
   },
   {
    "slug": "739a",
-   "path": "739a",
+   "path": "srl/7/739a",
    "id": null,
    "eli": null,
    "title": "Beschluss über die Zuständigkeit zur Erteilung von Reklamebewilligungen",
@@ -11825,7 +11825,7 @@
   },
   {
    "slug": "757",
-   "path": "757",
+   "path": "srl/7/757",
    "id": "G K 1998 2226 | G 1998 310",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Einreihung der Kantonsstrassen",
@@ -11846,7 +11846,7 @@
   },
   {
    "slug": "762",
-   "path": "762",
+   "path": "srl/7/762",
    "id": "G G XVIII 563",
    "eli": null,
    "title": "Dekret über einen Staatsbeitrag an die Kosten der Korrektion der Luthern und der Wigger mit ihren Zuflüssen",
@@ -11867,7 +11867,7 @@
   },
   {
    "slug": "768",
-   "path": "768",
+   "path": "srl/7/768",
    "id": null,
    "eli": null,
    "title": "Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen",
@@ -11888,7 +11888,7 @@
   },
   {
    "slug": "771-wnvv",
-   "path": "771-wnvv",
+   "path": "srl/7/771-wnvv",
    "id": null,
    "eli": null,
    "title": "Wassernutzungs- und Wasserversorgungsverordnung",
@@ -11909,7 +11909,7 @@
   },
   {
    "slug": "772a",
-   "path": "772a",
+   "path": "srl/7/772a",
    "id": "G G 2012 106",
    "eli": null,
    "title": "Beschluss über die Zuständigkeiten nach dem Kantonalen Stromversorgungsgesetz",
@@ -11930,7 +11930,7 @@
   },
   {
    "slug": "774a",
-   "path": "774a",
+   "path": "srl/7/774a",
    "id": "G 2026-032",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
@@ -11951,7 +11951,7 @@
   },
   {
    "slug": "774b",
-   "path": "774b",
+   "path": "srl/7/774b",
    "id": "G 2026-033",
    "eli": null,
    "title": "Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich",
@@ -11972,7 +11972,7 @@
   },
   {
    "slug": "800g",
-   "path": "800g",
+   "path": "srl/8/800g",
    "id": "G G 2018-025",
    "eli": null,
    "title": "Beschluss über den kantonalen Anteil an der Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern ab dem Jahr 2019",
@@ -11993,7 +11993,7 @@
   },
   {
    "slug": "800h-weiterbildungsfinanzierungsvereinbarung-wfv",
-   "path": "800h-weiterbildungsfinanzierungsvereinbarung-wfv",
+   "path": "srl/8/800h-weiterbildungsfinanzierungsvereinbarung-wfv",
    "id": "G G 2022-047",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -12014,7 +12014,7 @@
   },
   {
    "slug": "804",
-   "path": "804",
+   "path": "srl/8/804",
    "id": "G G 2010 96",
    "eli": null,
    "title": "Beschluss über den Betreiber des kantonalen Krebsregisters",
@@ -12035,7 +12035,7 @@
   },
   {
    "slug": "853b",
-   "path": "853b",
+   "path": "srl/8/853b",
    "id": "G K 2015 2497 | G 2015 222",
    "eli": null,
    "title": "Beschluss über die Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für die Tankstellenshops des Kantons Luzern",
@@ -12056,7 +12056,7 @@
   },
   {
    "slug": "854",
-   "path": "854",
+   "path": "srl/8/854",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis",
@@ -12077,7 +12077,7 @@
   },
   {
    "slug": "854a",
-   "path": "854a",
+   "path": "srl/8/854a",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis",
@@ -12098,7 +12098,7 @@
   },
   {
    "slug": "854b-nav-kita",
-   "path": "854b-nav-kita",
+   "path": "srl/8/854b-nav-kita",
    "id": "G G 2024-024",
    "eli": null,
    "title": "Normalarbeitsvertrag für Arbeitnehmende im Vorpraktikum in privaten Kindertagesstätten",
@@ -12119,7 +12119,7 @@
   },
   {
    "slug": "867g",
-   "path": "867g",
+   "path": "srl/8/867g",
    "id": "G G 2018-026",
    "eli": null,
    "title": "Beschluss über den kantonalen Anteil an der Vergütung der Kosten der Akut- und Übergangspflege ab dem Jahr 2019",
@@ -12140,7 +12140,7 @@
   },
   {
    "slug": "872",
-   "path": "872",
+   "path": "srl/8/872",
    "id": null,
    "eli": null,
    "title": "Kantonaler Rahmentarif der ärztlichen Leistungen in der Krankenpflegeversicherung",
@@ -12161,7 +12161,7 @@
   },
   {
    "slug": "873",
-   "path": "873",
+   "path": "srl/8/873",
    "id": "G G 1975 142",
    "eli": null,
    "title": "Kantonaler Rahmentarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt",
@@ -12182,7 +12182,7 @@
   },
   {
    "slug": "875",
-   "path": "875",
+   "path": "srl/8/875",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge",
@@ -12203,7 +12203,7 @@
   },
   {
    "slug": "897m",
-   "path": "897m",
+   "path": "srl/8/897m",
    "id": "G K 1983 1420",
    "eli": null,
    "title": "Dekret über Massnahmen zur Wohnbau- und Eigentumsförderung",
@@ -12224,7 +12224,7 @@
   },
   {
    "slug": "897n",
-   "path": "897n",
+   "path": "srl/8/897n",
    "id": "G G 1986 129",
    "eli": null,
    "title": "Dekret über die Bewilligung finanzieller Mittel zur Wohnbau- und Eigentumsförderung",
@@ -12245,7 +12245,7 @@
   },
   {
    "slug": "897o",
-   "path": "897o",
+   "path": "srl/8/897o",
    "id": "G K 1989 1731 | G 1989 329",
    "eli": null,
    "title": "Dekret über die Bewilligung finanzieller Mittel zur Wohnbau- und Eigentumsförderung",
@@ -12266,7 +12266,7 @@
   },
   {
    "slug": "897p",
-   "path": "897p",
+   "path": "srl/8/897p",
    "id": "G K 1991 743 | G 1991 129",
    "eli": null,
    "title": "Dekret über die Bewilligung finanzieller Mittel zur Wohnbau- und Eigentumsförderung",
@@ -12287,7 +12287,7 @@
   },
   {
    "slug": "897q",
-   "path": "897q",
+   "path": "srl/8/897q",
    "id": "G K 1992 2365 | G 1993 14",
    "eli": null,
    "title": "Dekret über die Bewilligung finanzieller Mittel zur Wohnbau- und Eigentumsförderung",
@@ -12308,7 +12308,7 @@
   },
   {
    "slug": "899",
-   "path": "899",
+   "path": "srl/8/899",
    "id": "G G 2021-068",
    "eli": null,
    "title": "Beschluss über die Formularpflicht im Mietrecht",
@@ -12329,7 +12329,7 @@
   },
   {
    "slug": "913",
-   "path": "913",
+   "path": "srl/9/913",
    "id": "G G XV 360",
    "eli": null,
    "title": "Dekret über bäuerliche Hilfsmassnahmen",
