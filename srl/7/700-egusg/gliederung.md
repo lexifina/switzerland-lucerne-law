@@ -7,7 +7,7 @@
 ## 4 Lärmschutz
 ## 5 Abfallbewirtschaftung
 ### 5.1 Allgemeine Bestimmungen
-### 5.2 Sanierung von Deponien und anderen durch Abfälle belasteten Standorten
+### 5.2 Belastete Standorte
 ## 6 Bodenschutz
 ## 7 Umweltgefährdende Stoffe und Organismen
 ## 8 Katastrophenschutz

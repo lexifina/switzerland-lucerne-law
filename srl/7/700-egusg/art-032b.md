@@ -1,0 +1,5 @@
+# § 32b Finanzierung
+1 Die Ausfallkosten und die Kosten, die der Kanton und die Gemeinden als Verursacher beziehungsweise Verursacherinnen zu tragen haben, sowie die Kosten für Untersuchungen von Standorten, an denen keine Belastungen festgestellt wurden, werden mit den Mitteln des vom Kanton treuhänderisch verwalteten Bilanzkontos Altlasten finanziert.
+2 Dem Bilanzkonto Altlasten werden die noch nicht verwendeten Mittel der bis zum 31. Dezember 2026 bei den steuerpflichtigen Personen erhobenen Sonderabgabe gutgeschrieben. Der Kanton und die Gemeinden tätigen je zur Hälfte weitere jährliche Einzahlungen, soweit es der Stand des Bilanzkontos und die zu erwartenden Kosten erfordern. Der Regierungsrat bestimmt den Mittelbedarf jeweils zwei Jahre im Voraus für eine Dauer von vier Jahren.
+3 Das Bilanzkonto Altlasten wird aufgelöst, sobald nach Abschluss der Untersuchungen, Überwachungen und Sanierungen keine weiteren Auszahlungen zu erfolgen haben.
+4 Der Regierungsrat regelt das Nähere in der Verordnung.
