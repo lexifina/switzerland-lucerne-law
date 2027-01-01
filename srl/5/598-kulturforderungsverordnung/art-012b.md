@@ -1,0 +1,5 @@
+# § 12b Verfahren
+1 Mittelgrosse Kulturbetriebe mit Standort im Kanton Luzern können sich auf Ausschreibung hin um Strukturbeiträge bewerben. Die Dienststelle Kultur bestimmt das Ausschreibungsverfahren.
+2 Die Dienststelle Kultur prüft die Bewerbungen gemeinsam mit den jeweiligen Standortgemeinden und beantragt beim Bildungs- und Kulturdepartement die Auswahl der zu fördernden mittelgrossen Kulturbetriebe.
+3 Die Dienststelle Kultur und die jeweilige Standortgemeinde verständigen sich über die zu leistenden Strukturbeiträge an die ausgewählten Kulturbetriebe. Sie erarbeiten die gemeinsame Leistungsvereinbarung und holen dazu die Empfehlungen der Kommission für die Strukturförderung mittelgrosser Kulturbetriebe ein.
+4 Der Regierungsrat entscheidet unter Einbezug dieser Empfehlungen über die kantonalen Strukturbeiträge an die einzelnen Kulturbetriebe und schliesst zusammen mit der jeweiligen Standortgemeinde und dem betreffenden Kulturbetrieb die gemeinsame Leistungsvereinbarung für die Dauer von vier Jahren ab.
