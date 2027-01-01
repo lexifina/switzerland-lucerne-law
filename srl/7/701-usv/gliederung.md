@@ -9,7 +9,7 @@
 ### 5.1 Allgemeine Bestimmungen
 ### 5.2 Sonderabfälle
 ### 5.3 Spezielle Abfallanlagen
-### 5.4 Sanierung von Deponien und anderen durch Abfälle belasteten Standorten
+### 5.4 Belastete Standorte
 ## 6 Bodenschutz
 ## 7 Umweltgefährdende Stoffe
 ## 8 Schutz vor Schädigungen durch ausserordentliche Ereignisse
