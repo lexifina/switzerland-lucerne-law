@@ -682,22 +682,10 @@
   },
   "95-watch-2027-01-02.json": {
    "acts": [
-    "201",
-    "25a-registerverordnung",
-    "26e-egovg",
-    "275",
-    "29a-giv",
-    "598-kulturforderungsverordnung",
-    "700-egusg",
-    "701-usv",
-    "712a",
-    "716a",
-    "866-pramienverbilligungsgesetz",
-    "866a-pramienverbilligungsverordnung",
-    "890a",
-    "950"
+    "351-polv",
+    "620-stg"
    ],
-   "sha256": "7e6091f24e58b853c26716772eb10a053b8fe8bcd3110d383559c89725281e84"
+   "sha256": "1531da2be5f0a31d8e9d3400edaa65465539dfc6365c51c5bccd891a8a86097f"
   }
  },
  "schema": 1

@@ -2083,7 +2083,7 @@
      "text_as_of": null,
      "units": 274,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/2608",
-     "sha256": "8f94909075425a4c5782145f44d60045eb574d6c36814e2263f61d55991b63bf"
+     "sha256": "de82181c07ad3b68012ad6fa46b8a2a5fc7200b3ec331f968260bdc7296267ec"
     },
     {
      "from": "2017-04-01",
@@ -2092,7 +2092,7 @@
      "text_as_of": null,
      "units": 274,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3042",
-     "sha256": "e831008c7cc4c08aa07a486d965d9f4953bed24a49dede5995f4e13158a96a85"
+     "sha256": "37618536694c6a42b53f1560a0c09422952f7233e0a74e4ab210b41f6a0082d8"
     },
     {
      "from": "2017-12-01",
@@ -2101,7 +2101,7 @@
      "text_as_of": null,
      "units": 274,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3153",
-     "sha256": "5cf9df167fd33c27b45de0e1f4e466f2c3ded4bc87d09564b378d70a5f44677e"
+     "sha256": "a50160315cfa8c1b5b959f31fd361eb85a86443c129e14fd9fc79a8508caafc1"
     },
     {
      "from": "2018-01-01",
@@ -2110,7 +2110,7 @@
      "text_as_of": null,
      "units": 283,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3168",
-     "sha256": "95ffdfd0f7ad42caae93402c9afedcd53abb71813ecbdba0ba7f5481fdc148b9"
+     "sha256": "1e599c10b1e6a12b26ffe708877f2b7f56b6d8d6165246213bccfb1e520f2818"
     },
     {
      "from": "2020-01-01",
@@ -2119,7 +2119,7 @@
      "text_as_of": null,
      "units": 291,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3529",
-     "sha256": "bae1c563b70f5e8d3cb8fe5d485a130c55ce180f3572426a2590193e4393677b"
+     "sha256": "561e38325167b971afd4732015d9fa09e2da0a06c0c3bbca0224240e49da58e9"
     },
     {
      "from": "2021-01-01",
@@ -2128,7 +2128,7 @@
      "text_as_of": null,
      "units": 293,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3681",
-     "sha256": "ec3291a535f8132bddd833064e59b135273797cdbfa02564387eec08d8dd8578"
+     "sha256": "f1d1a20f0ce1d5dc7d977724ebb8fc0dcf0a427a07d9b78528bec5d3a67ecd7e"
     },
     {
      "from": "2021-09-01",
@@ -2137,7 +2137,7 @@
      "text_as_of": null,
      "units": 293,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3811",
-     "sha256": "a0fe8abc234aaeed480b92e0ec448b9392aec653c3879b8e06e6e4b4b2ebffd8"
+     "sha256": "3184d2b6dcd63d1f2dd6eebd1786dae76f67e0a9db0552dfb7507217d7fab450"
     },
     {
      "from": "2022-01-01",
@@ -2146,7 +2146,7 @@
      "text_as_of": null,
      "units": 300,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3866",
-     "sha256": "1da9aa46c09be493cfd27f086ca4ce3ba3a067dc92926618d490c743d18e74c7"
+     "sha256": "867230c30750d2c07107aac5e744e0a19e9dbaebe031b3b418d49d5381c68f30"
     },
     {
      "from": "2023-01-01",
@@ -2155,7 +2155,7 @@
      "text_as_of": null,
      "units": 300,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/3961",
-     "sha256": "d91138634b0299ee35e357fb9c285b1ca09d82bc819f28b2f08b34f220d639ea"
+     "sha256": "8f74b2566ef07de1f5a66a5faa58e4a1e7ec7b6e17f2fca775ee151a4e1d36b5"
     },
     {
      "from": "2024-01-01",
@@ -2164,7 +2164,7 @@
      "text_as_of": null,
      "units": 300,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/4138",
-     "sha256": "d8edc889326904eb393be1c0f35561f6d921ddfd526eb5a738e55cf2b0227df2"
+     "sha256": "a8272c4e829fee655f391191bb252cc7de639e14ea318c3b50b4649242e8ef7f"
     },
     {
      "from": "2025-01-01",
@@ -2173,7 +2173,7 @@
      "text_as_of": null,
      "units": 304,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/4359",
-     "sha256": "8f729fdf021ac912c6f897451b5956aedf392e8c0480a93788fb76329e7bdd40"
+     "sha256": "691116adff4c4aa702c2958acb10a399d7bbc703aa447cf17fc16d691ff63714"
     },
     {
      "from": "2025-06-01",
@@ -2182,7 +2182,7 @@
      "text_as_of": null,
      "units": 304,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/4405",
-     "sha256": "e2a0c956e553852d37c49ac2990c7ff2a184a756549bf87c9db91b48de8be766"
+     "sha256": "9400aea76cb7727fb8835f5d9646c4b1c451cc49cf09fa48c0ccfe86e81eb7c2"
     },
     {
      "from": "2026-01-01",
@@ -2191,16 +2191,25 @@
      "text_as_of": null,
      "units": 304,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/4667",
-     "sha256": "248f939017cea745c68c21b0ae420e01eb16e19a8b1c34ed2a23bbf2c8393d34"
+     "sha256": "471664c8be122272b2c28ab120e0675eafaab6cf83b5105e2571190a135ff7ac"
     },
     {
      "from": "2026-10-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 304,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/620/versions/4995",
+     "sha256": "9652f8f3729564a927081bc29823dafb650e889f0fb21eeacef53ff2d19a67eb"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 303,
+     "units": 304,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/620",
-     "sha256": "97c5408791d3d4a764563a1e11bef65a5687ad6624ab44c62c96a0c4f8204820"
+     "sha256": "7592ce7c80e59453989aa27668b150eb0a47ccfc613e89942edb8930b03b1229"
     }
    ]
   },
@@ -6991,7 +7000,7 @@
      "text_as_of": null,
      "units": 20,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/2300",
-     "sha256": "b9eea6048c48cef9048c82dc4d32175a8bfe20197108e0541f494b52a44469b7"
+     "sha256": "578ad0d2542d5894a45167796634506deaac2e509f95024f9f8d604c6b667930"
     },
     {
      "from": "2016-06-01",
@@ -7000,7 +7009,7 @@
      "text_as_of": null,
      "units": 20,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/2814",
-     "sha256": "78a81502a45047d43748751b544c710e0813d36a9dd47bee6232f3cab704f52c"
+     "sha256": "9222cb9d2fad1b39a26c88ca345e476945f9eec5c6b7636135bf9a2509ba0d8a"
     },
     {
      "from": "2017-05-01",
@@ -7009,7 +7018,7 @@
      "text_as_of": null,
      "units": 20,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3037",
-     "sha256": "cf1abab8938f3de1639c52ea7d9d5df42520ece10663738de434f1858c3978e4"
+     "sha256": "3c0299b2ee3d527f7ad4e9ea04545d89e5cd30a7f352213ab5fed4b439ae83b9"
     },
     {
      "from": "2017-10-01",
@@ -7018,7 +7027,7 @@
      "text_as_of": null,
      "units": 20,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3145",
-     "sha256": "e66e7b362e009971b42a36b6c04ceccbc32b84f2d637eafda0f061eac230beea"
+     "sha256": "8b1184b71d31ca1667741b1a3f73c4444827657c68f7e71a2e795f82830eb4e8"
     },
     {
      "from": "2018-10-01",
@@ -7027,7 +7036,7 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3292",
-     "sha256": "e518b3fb617874d0508410a943c375046bbdd775029997501a128743b1781f99"
+     "sha256": "07fc6942eb548ec141f29499789a3d7ac84837ac3525d1dacec94a87951f2ade"
     },
     {
      "from": "2019-01-01",
@@ -7036,7 +7045,7 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3355",
-     "sha256": "23ba9d980980b88eb4afcebc759a8b0200a4a0486745a490c994948ddbad1aa8"
+     "sha256": "bbf182da7cae9ced60e44dcdfa9ec963bc56a1cfb765c9a2687a50041655773b"
     },
     {
      "from": "2020-01-01",
@@ -7045,7 +7054,7 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3492",
-     "sha256": "277223eb1e9f0e5c7822234a809fdd39fc2ad196fa72f38618cc2206ddd6c477"
+     "sha256": "6ca37b2edf92a83c5ba90874c79f6b900bf5a52770e3792312aea5b810ec7538"
     },
     {
      "from": "2021-01-01",
@@ -7054,7 +7063,7 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3689",
-     "sha256": "e5937d1fab916c0c49d63a57a9aec1e79df42a87061a5f38ec091eb0035963ae"
+     "sha256": "c874e7220359e135e29de3d9ef959c2ce7add781e3cfcbe8f8ebe0031d665baf"
     },
     {
      "from": "2021-11-01",
@@ -7063,7 +7072,7 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3831",
-     "sha256": "0fe00db54ea0e96ab3d957a711d5d45b1835c3dd729ddc88974ed45b8025d533"
+     "sha256": "19553749ad1e3c9e903be8490ff21426eaedcb3658c5c045d8f88d2afe17cb31"
     },
     {
      "from": "2022-06-01",
@@ -7072,7 +7081,7 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/3928",
-     "sha256": "cf4ca271dcceecad1a0708195582bbabb21f9f4aecfb215b956e1a23c70ac9c5"
+     "sha256": "7666546d3400d0bd22cfacc328a621574de0c0ccfa569fbb5811a88d75ecf5a1"
     },
     {
      "from": "2023-01-01",
@@ -7081,7 +7090,7 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4024",
-     "sha256": "56b7a306145b00e4c2cd45c331e629c4b8ce3c11cb3a52601bdd854c386767fc"
+     "sha256": "9a9c64d1d3144a0c7c477369f940df40603e83d3678f8aada1063c6bca968b4c"
     },
     {
      "from": "2023-07-01",
@@ -7090,7 +7099,7 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4072",
-     "sha256": "55ba9d09955b3661d296213162c959cd83c19ca5b53de66ffaf88ec860cda9c4"
+     "sha256": "3a1c1a056b2c657d35ce2111d374ec0a30fc9f006b4e067d24e7aff6a000e4a3"
     },
     {
      "from": "2023-09-01",
@@ -7099,7 +7108,7 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4125",
-     "sha256": "4368a4268f636b22bf56d9c29701912e255f713113a8825ac8436c6d2b7a5edf"
+     "sha256": "7ebdf4af465936c2c24adb4984340e1541e7ec1f656758254e244c7305dc05b2"
     },
     {
      "from": "2025-01-01",
@@ -7108,7 +7117,7 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4365",
-     "sha256": "4be4a1f0b9fbd4cbf53ff97c8bae87eac62c2427d7413ad7ae7f5e6e84510ca2"
+     "sha256": "4625ce83320cbe9607d927430dae869ec339b1cb93dafb44a33c422f3083ab32"
     },
     {
      "from": "2025-09-01",
@@ -7117,7 +7126,7 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4520",
-     "sha256": "95c1015ef50276a0fc3a77b146a4beeb12def3688752a37e9370818e1958ab11"
+     "sha256": "66476f7b101140854cb89ba435e3abc1a657f4b8a9fbffb1d42fc29e57f87bda"
     },
     {
      "from": "2025-12-01",
@@ -7126,7 +7135,7 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4545",
-     "sha256": "5b99366d5d7ccbf8ec83009a7e7216a9f5ee152408cbef01c3af9eec2729e533"
+     "sha256": "a78e89004bf0c687af4547c92eec5afd4e540dfd6bb2e2ea1c44f4541404ad2b"
     },
     {
      "from": "2026-01-01",
@@ -7135,16 +7144,34 @@
      "text_as_of": null,
      "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4579",
-     "sha256": "91e66f66aad58c3a2df61982421ebcd85f8ecc40082658cf98f1294c1edb7d90"
+     "sha256": "2ded4c8844872798978b505be2ac7ab8d37311b6785462d65abd8d1d64393aba"
     },
     {
      "from": "2026-07-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 26,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4797",
+     "sha256": "a5f4592778eb81af895ed2c6074bd1770a6ca82880d8ca0f9fc9038ea0ba2a63"
+    },
+    {
+     "from": "2026-12-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 26,
+     "source_url": "https://srl.lu.ch/api/de/texts_of_law/351/versions/4962",
+     "sha256": "03c94a92d9baa69a52f81c68e686d2e30e867131c44234c69aadb23797e7b5a2"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 25,
+     "units": 26,
      "source_url": "https://srl.lu.ch/api/de/texts_of_law/351",
-     "sha256": "485cea3c94c7a651821d5f1f7bd0b0ffb60494fef16d44f1d715d4786ceb7589"
+     "sha256": "fecd0a5a815c7b1a6642bd631dd62ba77ccd4e409a56ba4fda9b6d2af4e3b716"
     }
    ]
   },
