@@ -1,6 +1,6 @@
 # Verordnung über die Staatsanwaltschaft
 
-SRL 275 · 7 versions, from 2015-11-01 (latest in force: 2025-01-01) · <https://srl.lu.ch/app/de/texts_of_law/275>
+SRL 275 · 8 versions, from 2015-11-01 (latest in force: 2027-01-01) · <https://srl.lu.ch/app/de/texts_of_law/275>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -26,7 +26,7 @@ SRL 275 · 7 versions, from 2015-11-01 (latest in force: 2025-01-01) · <https:/
 | § 19 | [art-019.md](art-019.md) | 0 |  |
 | § 20 | [art-020.md](art-020.md) | 0 |  |
 | § A1-1 | [art-a001-001.md](art-a001-001.md) | 0 |  |
-| § A1-2 | [art-a001-002.md](art-a001-002.md) | 2 | 2025-01-01 |
+| § A1-2 | [art-a001-002.md](art-a001-002.md) | 3 | 2027-01-01 |
 | § A1-3 | [art-a001-003.md](art-a001-003.md) | 2 | 2021-01-01 |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
 | Titel und Ingress | [ingress.md](ingress.md) | 1 | 2023-04-01 |

@@ -1,6 +1,6 @@
 # Umweltschutzverordnung
 
-USV · 7 versions, from 2014-10-01 (latest in force: 2025-01-01) · <https://srl.lu.ch/app/de/texts_of_law/701>
+USV · 8 versions, from 2014-10-01 (latest in force: 2027-01-01) · <https://srl.lu.ch/app/de/texts_of_law/701>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -18,12 +18,12 @@ USV · 7 versions, from 2014-10-01 (latest in force: 2025-01-01) · <https://srl
 | § 12 | [art-012.md](art-012.md) | 0 |  |
 | § 13 | [art-013.md](art-013.md) | 0 |  |
 | § 14 | [art-014.md](art-014.md) | 0 |  |
-| § 15 | [art-015.md](art-015.md) | 0 |  |
-| § 16 | [art-016.md](art-016.md) | 0 |  |
+| § 15 | [art-015.md](art-015.md) | 1 | 2027-01-01 |
+| § 16 | [art-016.md](art-016.md) | 1 | 2027-01-01 |
 | § 17 | [art-017.md](art-017.md) | 0 |  |
 | § 17a | [art-017a.md](art-017a.md) | 0 |  |
 | § 18 | [art-018.md](art-018.md) | 0 |  |
-| § 19 | [art-019.md](art-019.md) | 1 | 2018-01-01 |
+| § 19 | [art-019.md](art-019.md) | 2 | 2027-01-01 |
 | § 19a | [art-019a.md](art-019a.md) | 1 | 2018-01-01 |
 | § 19b | [art-019b.md](art-019b.md) | 1 | 2025-01-01 |
 | § 20 | [art-020.md](art-020.md) | 0 |  |
@@ -35,12 +35,12 @@ USV · 7 versions, from 2014-10-01 (latest in force: 2025-01-01) · <https://srl
 | § 26 | [art-026.md](art-026.md) | 0 |  |
 | § 27 | [art-027.md](art-027.md) | 0 |  |
 | § 28 | [art-028.md](art-028.md) | 0 |  |
-| § 29 | [art-029.md](art-029.md) | 0 |  |
-| § 30 | [art-030.md](art-030.md) | 0 |  |
-| § 31 | [art-031.md](art-031.md) | 0 |  |
-| § 31a | [art-031a.md](art-031a.md) | 0 |  |
-| § 32 | [art-032.md](art-032.md) | 1 | 2017-03-01 |
-| § 32a | [art-032a.md](art-032a.md) | 1 | 2017-03-01 |
+| § 29 | [art-029.md](art-029.md) | 1 | 2027-01-01 |
+| § 30 | [art-030.md](art-030.md) | 1 | 2027-01-01 |
+| § 31 | [art-031.md](art-031.md) | 1 | 2027-01-01 |
+| § 31a | [art-031a.md](art-031a.md) | 1 | 2027-01-01 |
+| § 32 | [art-032.md](art-032.md) | 2 | 2027-01-01 |
+| § 32a | [art-032a.md](art-032a.md) | 2 | 2027-01-01 |
 | § 33 | [art-033.md](art-033.md) | 0 |  |
 | § 34 | [art-034.md](art-034.md) | 0 |  |
 | § 35 | [art-035.md](art-035.md) | 1 | 2016-03-01 |
@@ -62,5 +62,5 @@ USV · 7 versions, from 2014-10-01 (latest in force: 2025-01-01) · <https://srl
 | § 50 | [art-050.md](art-050.md) | 0 |  |
 | § 51 | [art-051.md](art-051.md) | 0 |  |
 | § 52 | [art-052.md](art-052.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 2 | 2025-01-01 |
+| Gliederung | [gliederung.md](gliederung.md) | 3 | 2027-01-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 2 | 2025-01-01 |

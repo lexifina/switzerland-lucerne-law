@@ -1,6 +1,6 @@
 # Verordnung zum Bundesgesetz über das Messwesen
 
-SRL 950 · 6 versions, from 2014-07-01 (latest in force: 2026-01-01) · <https://srl.lu.ch/app/de/texts_of_law/950>
+SRL 950 · 7 versions, from 2014-07-01 (latest in force: 2027-01-01) · <https://srl.lu.ch/app/de/texts_of_law/950>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -14,7 +14,7 @@ SRL 950 · 6 versions, from 2014-07-01 (latest in force: 2026-01-01) · <https:/
 | § 8 | [art-008.md](art-008.md) | 0 |  |
 | § 9 | [art-009.md](art-009.md) | 0 |  |
 | § A1-1 | [art-a001-001.md](art-a001-001.md) | 3 | 2021-04-01 |
-| § A1-2 | [art-a001-002.md](art-a001-002.md) | 2 | 2025-01-01 |
+| § A1-2 | [art-a001-002.md](art-a001-002.md) | 3 | 2027-01-01 |
 | § A1-3 | [art-a001-003.md](art-a001-003.md) | 2 | 2025-01-01 |
 | § A1-4 | [art-a001-004.md](art-a001-004.md) | 2 | 2021-04-01 |
 | Gliederung | [gliederung.md](gliederung.md) | 1 | 2025-01-01 |
