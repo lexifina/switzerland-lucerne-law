@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lucerne only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:06 UTC, Lucerne: systematic collection (srl.lu.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Lucerne: systematic collection (srl.lu.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-lucerne-20270102t150707z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-lucerne-20270102t140712z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-lucerne-20270102t130653z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-lucerne-20270102t120842z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-lucerne-20270102t110628z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-lucerne-20270102t100631z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-lucerne-20270102t080750z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-lucerne-20270102t050030z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-lucerne-20270101t140822z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-lucerne-20270101t130729z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-lucerne-20270101t120714z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-lucerne-20270101t110714z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-lucerne-20270101t100714z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-lucerne-20270101t090720z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-lucerne-20270101t080716z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-lucerne-20270101t051937z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-lucerne-20261231t110930z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-lucerne-20261231t051702z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-lucerne-20261229t150654z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-lucerne-20261229t140706z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-lucerne-20261229t130705z) | lexwork-lucerne | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:06](checks/2026-12.md#ch-lexwork-lucerne-20261206t060638z) | lexwork-lucerne | 92 | 0 | 0 | 0 | 40 (0) | no change | — |
 | [2026-12-05 05:56](checks/2026-12.md#ch-lexwork-lucerne-20261205t055644z) | lexwork-lucerne | 94 | 0 | 0 | 0 | 40 (0) | no change | — |
 | [2026-12-04 05:59](checks/2026-12.md#ch-lexwork-lucerne-20261204t055911z) | lexwork-lucerne | 95 | 0 | 3 | 0 | 39 (0) | changes found | [4](https://github.com/lexifina/switzerland-lucerne-law/compare/23245126cdf1...a17a3d96706d) |
-| [2026-12-03 05:57](checks/2026-12.md#ch-lexwork-lucerne-20261203t055758z) | lexwork-lucerne | 93 | 0 | 1 | 0 | 44 (0) | changes found | [2](https://github.com/lexifina/switzerland-lucerne-law/compare/ce2a45510c8a...24f6fe375d73) |
-| [2026-12-02 06:03](checks/2026-12.md#ch-lexwork-lucerne-20261202t060325z) | lexwork-lucerne | 300 | 0 | 2 | 0 | 42 (0) | changes found | [3](https://github.com/lexifina/switzerland-lucerne-law/compare/094649f97464...f4f89fee0409) |
-| [2026-12-01 06:27](checks/2026-12.md#ch-lexwork-lucerne-20261201t062741z) | lexwork-lucerne | 335 | 0 | 1 | 0 | 41 (0) | changes found | — |
-| [2026-11-30 06:24](checks/2026-11.md#ch-lexwork-lucerne-20261130t062446z) | lexwork-lucerne | 337 | 0 | 1 | 0 | 41 (0) | changes found | — |
 
 ## Check it yourself
 
